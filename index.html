@@ -251,22 +251,25 @@
   .ms span { display:block; color:var(--mute); white-space:nowrap; }
   .ms em { font-style:normal; color:var(--sub); }
   @media (max-width:760px){ .track{display:none} .labels{height:auto;display:grid;gap:.6rem} .ms{position:static;width:auto!important} }
-  /* 왼쪽 인덱스 레이아웃 */
-  .doc { max-width:64rem; }
-  .doc > header.intro, .doc > section { display:grid !important; grid-template-columns:8.5rem minmax(0,1fr); column-gap:2.5rem; row-gap:0 !important; padding-top:2.8rem; border-bottom:0; }
-  .doc > header.intro > .sh, .doc > section > .sh { grid-column:1; grid-row:1 / span 20; display:block; border:0; padding:0; margin:0; }
-  .doc > header.intro > .sh h2, .doc > section > .sh h2 { font-size:1rem; font-weight:800; margin:0; padding-top:.2rem; border-top:2px solid var(--ink); padding-top:.6rem; }
-  .doc > header.intro > .sh p, .doc > section > .sh p { margin:.3rem 0 0; font-size:.8rem; color:var(--mute); }
-  .doc > header.intro > :not(.sh), .doc > section > :not(.sh) { grid-column:2; }
-  .doc > section > .company:first-of-type, .doc > section > .tbl:first-of-type { border-top:2px solid var(--ink); }
-  .doc > header.intro > .who { border-top:2px solid var(--ink); padding-top:1.2rem; }
-  .company { padding-top:1.6rem; }
   p, dd, li, td { text-wrap:pretty; }
   h1, h2, h3 { text-wrap:balance; }
   .summary { max-width:42rem; }
-  @media (max-width:760px){ .doc > header.intro, .doc > section { grid-template-columns:1fr; } .doc > header.intro > .sh, .doc > section > .sh { grid-row:auto; margin-bottom:.8rem; } .doc > header.intro > :not(.sh), .doc > section > :not(.sh) { grid-column:1; } }
   .crumb { margin:0 0 .25rem; font-size:.74rem; color:var(--mute); }
   .crumb i { font-style:normal; margin:0 .2rem; }
+  /* 브레드크럼 */
+  .doc { max-width:60rem; }
+  .crumbs { display:flex; gap:3px; margin:2.4rem 0 1.2rem; font-size:.85rem; }
+  .doc > section { padding-top:0 !important; }
+  .doc > header.intro { padding-bottom:1.6rem; }
+  .doc > header.intro > .crumbs { margin-top:0; grid-column:1 / -1; }
+  .crumbs span { position:relative; padding:.5rem 1.1rem .5rem 1.4rem; background:#ededed; color:var(--mute); clip-path:polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%, 10px 50%); white-space:nowrap; }
+  .crumbs span:first-child { padding-left:1rem; clip-path:polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%); border-radius:4px 0 0 4px; }
+  .crumbs span.on { background:var(--ink); color:#fff; font-weight:700; }
+  .crumbs.sub { margin:2.4rem 0 .2rem; font-size:.78rem; }
+  .crumbs.sub span { padding:.35rem .9rem .35rem 1.2rem; }
+  .crumbs.sub span.on { background:#5a5a5a; }
+  section .company { border-top:0; padding-top:.6rem; }
+  @media (max-width:760px){ .crumbs { overflow-x:auto; } .crumbs span { padding:.45rem .7rem .45rem 1rem; } }
   /* 정적 문서 */
   .doc { max-width:60rem; margin:0 auto; padding:3rem 1.5rem 4rem; }
   .doc .intro { padding-top:0; }
@@ -292,7 +295,7 @@
 <body>
 <main class="doc">
   <header class="intro solo" id="top">
-    <div class="sh"><h2>소개</h2></div>
+    <nav class="crumbs" aria-label="이력서 구성"><span class="on">소개</span><span class="">경력</span><span class="">역량</span><span class="">학력·교육</span><span class="">외부 활동</span></nav>
     <div class="who">
       <p class="kick">교육 상품·서비스 PM 한연희 · jess0884@gmail.com</p>
       <h1>운영 데이터로 문제를 찾고, <br>다음 회차를 개선하는 교육 PM</h1>
@@ -309,7 +312,8 @@
   </header>
 
   <section id="career">
-    <div class="sh"><h2>경력</h2><p>5년 7개월</p></div>
+    <nav class="crumbs" aria-label="이력서 구성"><span class="">소개</span><span class="on">경력</span><span class="">역량</span><span class="">학력·교육</span><span class="">외부 활동</span></nav>
+    <nav class="crumbs sub" aria-label="이력서 구성"><span class="on">듀오톤</span><span class="">구름</span><span class="">이브레인</span></nav>
     <div class="company">
       <div class="co-head">
         <h2>듀오톤</h2>
@@ -322,25 +326,23 @@
       </div>
       <div class="projects"><article class="case" id="c-os">
         <div class="cbody">
-          <p class="crumb">경력 <i>›</i> 듀오톤 <i>›</i> 대표 프로젝트</p>
           <h3>디자이너 컨퍼런스 오픈스퀘어 2026<span class="when">2025 ~ 2026</span></h3>
           <dl class="psr"><dt>Problem</dt><dd>2025년 회고에서 연사 라인업이 유명할수록 모객은 잘되지만, 만족도는 실무 세션이 더 높다는 점을 확인했습니다.</dd><dt>Action</dt><dd>빠른 매출 확보에 효과가 있었던 슈퍼 얼리버드·얼리버드·일반 3단계 판매를 이어가고, 현장에 오기 어려운 사람을 위한 영상 단독 상품을 구성했습니다.</dd><dt>Impact</dt><dd><b>2026년 하반기 판매 1위</b>. 판매 시작 25일 만에 <b>123명, 약 986만 원</b>의 매출을 올렸고, 현장 구매의 <b>74%</b>를 슈퍼 얼리버드 기간에 확보했습니다. 유료 참석자 노쇼율은 <b>9.5%</b>였습니다.</dd></dl>
         </div>
       </article><article class="case" id="c-nl">
         <div class="cbody">
-          <p class="crumb">경력 <i>›</i> 듀오톤 <i>›</i> 대표 프로젝트</p>
           <h3>멤버십 관리: 월간 뉴스레터·분기별 세미나<span class="when">2025 ~ 2026</span></h3>
           <dl class="psr"><dt>Problem</dt><dd>AI 때문에 기술 교육 콘텐츠의 수명이 짧아지면서, 이미 결제한 멤버십 구독자에게 계속 새로운 가치를 줄 방법이 필요했습니다.</dd><dt>Action</dt><dd>구독자 혜택으로 월간 뉴스레터와 분기별 세미나를 기획해 운영했습니다. 뉴스레터는 발송 결과를 매번 확인하며 제목, 발송 시간, 분량, 수신 그룹을 개선했습니다.</dd><dt>Impact</dt><dd>뉴스레터 평균 오픈율이 3~5월 24.1%에서 6~8월 <b>31.9%(+7.8%p)</b>로 올랐고, 8월에는 <b>36.0%</b>로 최고치를 기록했습니다. 분기별 세미나에는 3회 동안 <b>114명</b>이 신청했습니다.</dd></dl>
         </div>
       </article><article class="case" id="c-lms">
         <div class="cbody">
-          <p class="crumb">경력 <i>›</i> 듀오톤 <i>›</i> 대표 프로젝트</p>
           <h3>고용노동부 원격훈련 학습 시스템(LMS) 이전<span class="when">2026</span></h3>
           <dl class="psr"><dt>Problem</dt><dd>원격훈련에 필요한 학습 시스템을 학습자·강사·운영팀이 함께 써야 했지만, 세 사용자의 업무와 권한이 달랐습니다.</dd><dt>Action</dt><dd>화면을 학습자·강사·관리자 3개 모듈로 분리 설계하고, 업체 검토와 개발·운영팀 일정 조율을 맡았습니다. 오픈 전 기능 QA에서는 AI로 테스트용 데이터를 만들어 파일 용량 제한 같은 예외 상황까지 검수했습니다.</dd><dt>Impact</dt><dd>학습자·강사·관리자 <b>3개 모듈을 모두 오픈</b>해, 고용노동부 원격훈련 운영을 시작했습니다.</dd><dt>Lesson Learned</dt><dd>이전 플랫폼을 아는 사람이 적어 기능 QA 인원이 제한됐던 경험에서, 새 플랫폼의 운영 매뉴얼을 문서화하자는 개선안을 냈습니다.</dd></dl>
           
         </div>
       </article></div>
     </div>
+    <nav class="crumbs sub" aria-label="이력서 구성"><span class="">듀오톤</span><span class="on">구름</span><span class="">이브레인</span></nav>
     <div class="company">
       <div class="co-head">
         <h2>구름</h2>
@@ -353,18 +355,17 @@
       </div>
       <div class="projects"><article class="case" id="c-pf">
         <div class="cbody">
-          <p class="crumb">경력 <i>›</i> 구름 <i>›</i> 대표 프로젝트</p>
           <h3>단기 심화 과정 PROFECT<span class="when">2024 ~ 2025</span></h3>
           <dl class="psr"><dt>Problem</dt><dd>KDT 수료생 피드백에서 실무에 가까운 팀 프로젝트 경험이 부족하다는 의견이 나왔습니다.</dd><dt>Action</dt><dd>강의를 늘리는 대신 팀 프로젝트 중심의 단기 심화 과정을 제안하고, 과정 구조와 커리큘럼 기획, 운영 실무를 전담했습니다.</dd><dt>Impact</dt><dd><b>신규 과정을 개설</b>해 2024~2025년 운영했습니다.</dd></dl>
         </div>
       </article><article class="case" id="c-hk">
         <div class="cbody">
-          <p class="crumb">경력 <i>›</i> 구름 <i>›</i> 대표 프로젝트</p>
           <h3>생성형 AI 업무 자동화<span class="when">2023 ~ 2024</span></h3>
           <dl class="psr"><dt>Problem</dt><dd>교육 콘텐츠의 문제 변환 작업을 사람이 직접 해 1건에 약 20분이 걸렸습니다.</dd><dt>Action</dt><dd>팀원으로 생성형 AI 기반 문제 변환 도구를 함께 기획하고 만들었습니다.</dd><dt>Impact</dt><dd>작업 시간이 1건당 <b>20분에서 1분 내외</b>로 줄었고, 사내 해커톤에서 <b>1위(2023)</b>와 3위(2024)를 수상했습니다.</dd></dl>
         </div>
       </article></div>
     </div>
+    <nav class="crumbs sub" aria-label="이력서 구성"><span class="">듀오톤</span><span class="">구름</span><span class="on">이브레인</span></nav>
     <div class="company">
       <div class="co-head">
         <h2>이브레인</h2>
@@ -380,7 +381,7 @@
   </section>
 
   <section id="skills">
-    <div class="sh"><h2>역량</h2></div>
+    <nav class="crumbs" aria-label="이력서 구성"><span class="">소개</span><span class="">경력</span><span class="on">역량</span><span class="">학력·교육</span><span class="">외부 활동</span></nav>
     <table class="tbl kv"><tbody>
       <tr><td class="k">교육 상품 기획</td><td>컨퍼런스·세미나·VOD·국비 훈련 과정을 기획부터 판매·운영까지</td></tr>
       <tr><td class="k">서비스·플랫폼 기획</td><td>학습자·강사·관리자 3개 모듈 LMS 이전, 앱·웹 서비스 기획</td></tr>
@@ -391,12 +392,12 @@
   </section>
 
   <section id="edu">
-    <div class="sh"><h2>학력·교육</h2></div>
+    <nav class="crumbs" aria-label="이력서 구성"><span class="">소개</span><span class="">경력</span><span class="">역량</span><span class="on">학력·교육</span><span class="">외부 활동</span></nav>
     <table class="tbl"><tbody><tr><td class="y">2018.03 ~ 2026.08</td><td><b>명지대학교 디지털콘텐츠디자인학과</b></td><td>졸업 (재직 병행)</td></tr><tr><td class="y">2022</td><td><b>Apple Developer Academy @ POSTECH</b></td><td>1기 수료 · iOS 앱 4종 기획</td></tr><tr><td class="y">2019</td><td><b>멋쟁이사자처럼 대학</b></td><td>7기 수료 · 대학 연합 웹 개발 동아리</td></tr></tbody></table>
   </section>
 
   <section id="act">
-    <div class="sh"><h2>외부 활동</h2></div>
+    <nav class="crumbs" aria-label="이력서 구성"><span class="">소개</span><span class="">경력</span><span class="">역량</span><span class="">학력·교육</span><span class="on">외부 활동</span></nav>
     <table class="tbl"><tbody><tr><td class="y">2026</td><td><b>멋쟁이사자처럼 대학</b></td><td>14기 아이디어톤 심사위원 (기획)</td></tr><tr><td class="y">2024 ~ 2025</td><td><b>구름톤 유니브</b></td><td>멘토, 발표 「해커톤 기획 마스터하기」</td></tr><tr><td class="y">2022</td><td><b>인프콘 2022</b></td><td>발표 「본투비 제너럴리스트가 커뮤니티에서 성장하는 법」</td></tr><tr><td class="y">2019 ~ 2021</td><td><b>GDG Seoul · GDG Campus Korea</b></td><td>오거나이저</td></tr><tr><td class="y">2019 ~ 현재</td><td><b>Women Techmakers Korea</b></td><td>앰버서더</td></tr></tbody></table>
   </section>
 
