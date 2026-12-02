@@ -7,60 +7,50 @@
 <meta name="description" content="PM 한연희 이력서">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-  :root { --ink:#1a1a1a; --ink-2:#4a4a4a; --ink-3:#8c8c8c; --rule:#bdbdbd; --rule-2:#e6e6e6; }
+  /* Editorial master: shared column grid, consistent hierarchy and baseline rhythm */
+  :root { --ink:#191b1e; --ink-2:#41464b; --ink-3:#686f75; --rule:#c9cdd0; --rule-2:#e0e3e5; --blue:#1a56db; }
   * { box-sizing:border-box; }
   html { font-size:15px; }
-  body { margin:0; background:#e4e4e4; color:var(--ink); font-family:"Pretendard",sans-serif; line-height:1.55; word-break:keep-all; font-variant-numeric:tabular-nums; }
+  body { margin:0; background:#e8eaeb; color:var(--ink); font-family:"Pretendard",sans-serif; line-height:1.52; word-break:keep-all; font-variant-numeric:tabular-nums; }
   p, li, dd, td { text-wrap:pretty; }
   a { color:inherit; text-decoration:none; }
-  a.l { color:#1a56db; text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px; }
+  a.l { color:var(--blue); text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px; }
   a.l b { color:inherit; }
   ul { margin:0; padding:0; list-style:none; }
   b { font-weight:700; color:var(--ink); }
-
-  .sheet { width:210mm; height:297mm; margin:24px auto; background:#fff; padding:15mm 17mm 11mm; position:relative; box-shadow:0 2px 10px rgba(0,0,0,.1); }
-  .sheet > .body { }
-  .foot { position:absolute; left:17mm; right:17mm; bottom:6mm; margin:0; display:flex; justify-content:space-between; font-size:.66rem; color:var(--ink-3); }
-
-  .title { text-align:center; font-size:.95rem; font-weight:800; letter-spacing:.12em; margin:0 0 4mm; padding-bottom:3mm; border-bottom:1.5px solid var(--ink); }
-  .who { display:grid; grid-template-columns:1fr auto; gap:1rem; align-items:end; padding:1mm 0 5mm; }
-  .who h1 { margin:0; font-size:1.9rem; font-weight:700; letter-spacing:-.01em; line-height:1.1; }
-  .who .role { margin:.4rem 0 0; font-size:.86rem; color:var(--ink-2); }
-  .who dl { margin:0; display:grid; grid-template-columns:auto auto; gap:.05rem .9rem; font-size:.74rem; }
-  .who dt { color:var(--ink-3); }
+  .sheet { width:210mm; height:297mm; margin:24px auto; background:#fff; padding:15mm 17mm 11mm; position:relative; box-shadow:0 2px 9px rgba(20,25,30,.10); }
+  .who { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:6mm; align-items:end; padding:1mm 0 5.5mm; }
+  .who h1 { margin:0; font-size:2.12rem; font-weight:800; letter-spacing:-.035em; line-height:1.07; }
+  .who .role { margin:.5rem 0 0; font-size:.89rem; color:var(--ink-2); font-weight:500; }
+  .who dl { margin:0; display:grid; grid-template-columns:auto auto; gap:.12rem .9rem; font-size:.76rem; line-height:1.43; }
+  .who dt { color:var(--ink-3); font-weight:600; }
   .who dd { margin:0; color:var(--ink-2); }
-
-  /* 행: 왼쪽 라벨 · 오른쪽 내용 */
-  .row { display:grid; grid-template-columns:24mm 1fr; column-gap:6mm; padding:4mm 0; border-top:1px solid var(--rule); }
-  .row > h2 { margin:0; font-size:.86rem; font-weight:700; line-height:1.5; }
-  .row > h2 small { display:block; font-weight:400; font-size:.7rem; color:var(--ink-3); }
-  .summary { margin:0; font-size:.84rem; color:var(--ink-2); }
-
-  /* 경력 */
+  .row { display:grid; grid-template-columns:24mm minmax(0,1fr); column-gap:6mm; padding:4mm 0; border-top:1px solid var(--rule); }
+  .row:first-of-type { border-top:1.5px solid var(--ink); }
+  .row > h2 { margin:0; font-size:.9rem; font-weight:800; line-height:1.4; letter-spacing:-.012em; }
+  .summary { margin:0; font-size:.86rem; color:var(--ink-2); line-height:1.55; }
   .job + .job { margin-top:3mm; padding-top:3mm; border-top:1px solid var(--rule-2); }
-  .job-h { display:grid; grid-template-columns:1fr auto; align-items:baseline; gap:1rem; }
-  .job-h h3 { margin:0; font-size:.98rem; font-weight:700; }
-  .job-h h3 small { font-weight:500; font-size:.78rem; color:var(--ink-2); margin-left:.45rem; }
-  .job-h p { margin:0; font-size:.74rem; color:var(--ink-2); }
+  .job-h { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:baseline; gap:.7rem; }
+  .job-h h3 { margin:0; font-size:1.02rem; font-weight:800; line-height:1.35; letter-spacing:-.012em; }
+  .job-h h3 small { font-weight:500; font-size:.8rem; color:var(--ink-2); margin-left:.5rem; letter-spacing:normal; }
+  .job-h p { margin:0; font-size:.76rem; color:var(--ink-2); white-space:nowrap; }
   .job-h p span { color:var(--ink-3); }
   .experience-cont .job:first-child .job-h h3 { opacity:.65; }
-  .what { margin:0 0 .35rem; font-size:.72rem; color:var(--ink-3); }
-  .dash li { position:relative; padding-left:.75rem; font-size:.8rem; color:var(--ink-2); margin:.08rem 0; }
-  .dash li::before { content:""; position:absolute; left:0; top:.7em; width:.3rem; height:1px; background:var(--ink-3); }
-
-  .proj { margin-top:2mm; }
-  .proj h4 { margin:0 0 .15rem; font-size:.82rem; font-weight:700; display:flex; justify-content:space-between; gap:1rem; }
-  .proj h4 span { font-weight:400; font-size:.7rem; color:var(--ink-3); white-space:nowrap; }
-  .proj dl { margin:0; display:grid; grid-template-columns:3.5rem 1fr; gap:.04rem .5rem; font-size:.77rem; line-height:1.5; }
-  .proj dt { font-size:.66rem; color:var(--ink-3); padding-top:.1rem; }
+  .what { margin:.12rem 0 .45rem; font-size:.75rem; color:var(--ink-3); }
+  .dash li { position:relative; padding-left:.78rem; font-size:.81rem; color:var(--ink-2); margin:.1rem 0; line-height:1.5; }
+  .dash li::before { content:""; position:absolute; left:0; top:.72em; width:.31rem; height:1px; background:var(--ink-3); }
+  .proj { margin-top:2.2mm; }
+  .proj + .proj { margin-top:2.1mm; padding-top:1.5mm; border-top:1px solid var(--rule-2); }
+  .proj h4 { margin:0 0 .25rem; font-size:.85rem; line-height:1.4; font-weight:800; display:flex; justify-content:space-between; align-items:baseline; gap:.7rem; }
+  .proj h4 span { font-weight:500; font-size:.73rem; color:var(--ink-3); white-space:nowrap; }
+  .proj dl { margin:0; display:grid; grid-template-columns:3.55rem minmax(0,1fr); gap:.1rem .55rem; font-size:.8rem; line-height:1.5; }
+  .proj dt { font-size:.7rem; font-weight:600; color:var(--ink-3); padding-top:.1rem; }
+  .proj dt:last-of-type { color:var(--ink); font-weight:700; }
   .proj dd { margin:0; color:var(--ink-2); }
-
-  /* 표 */
-  table { width:100%; border-collapse:collapse; font-size:.79rem; }
-  td { padding:.16rem 0; vertical-align:top; color:var(--ink-2); }
+  table { width:100%; border-collapse:collapse; font-size:.81rem; line-height:1.48; }
+  td { padding:.19rem 0; vertical-align:top; color:var(--ink-2); }
   td.y { width:24mm; color:var(--ink-3); white-space:nowrap; }
-  td.k { width:30mm; color:var(--ink); font-weight:600; }
-
+  td.k { width:30mm; color:var(--ink); font-weight:700; }
   @page { size:A4; margin:0; }
   @media print {
     body { background:#fff; }
@@ -71,8 +61,11 @@
   @media screen and (max-width:820px) {
     .experience-cont > h2 { display:none; }
     .sheet { width:auto; height:auto; margin:0; padding:1.4rem 1.1rem; }
-    .row, .who { grid-template-columns:1fr; row-gap:.5rem; }
+    .row, .who { grid-template-columns:1fr; row-gap:.6rem; }
+    .job-h { grid-template-columns:minmax(0,1fr); gap:.18rem; }
+    .job-h p { white-space:normal; }
     td.y, td.k { width:6.5rem; }
+    .who dl { justify-content:start; }
   }
 </style>
 </head>
@@ -224,7 +217,7 @@
     <section class="row">
       <h2>Awards &amp; Side Projects</h2>
       <table>
-        <tr><td class="y">2024</td><td><a class="l" href="https://youtu.be/lcMANrDdTSw" target="_blank" rel="noopener"><b>Gemini API 서비스</b></a>: Google 공모전 출품, PM</td></tr>
+        <tr><td class="y">2024</td><td><a class="l" href="https://ai.google.dev/competition/projects/muse-diary" target="_blank" rel="noopener"><b>Muse Diary</b></a>: Gemini API 기반 일기·음악 추천 앱, Google 공모전 출품, PM<br><b><a class="l" href="https://github.com/geminiApiDevKorea" target="_blank" rel="noopener">GitHub 소스코드 공개</a></b> (<a class="l" href="https://github.com/geminiApiDevKorea/diary_flutter" target="_blank" rel="noopener">Flutter 앱</a> · <a class="l" href="https://github.com/geminiApiDevKorea/gem-api" target="_blank" rel="noopener">서버 API</a>) · <a class="l" href="https://youtu.be/lcMANrDdTSw" target="_blank" rel="noopener">시연 영상</a></td></tr>
         <tr><td class="y">2022</td><td><a class="l" href="https://apps.apple.com/kr/app/merging/id6444030377" target="_blank" rel="noopener"><b>Merging</b></a>: App Store ‘오늘의 앱’ 선정</td></tr>
         <tr><td class="y">2022</td><td><a class="l" href="https://www.behance.net/gallery/159725647/-UIUX-" target="_blank" rel="noopener"><b>당근채찍</b></a>: 과학기술정보통신부 장관상</td></tr>
       </table>
