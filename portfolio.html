@@ -185,6 +185,13 @@
   .case-support.cohort .case-metrics > p { grid-column:1/-1; margin-bottom:.5em; }
   .case-support.cohort .case-metric { align-content:start; }
   .case-support.cohort .case-metric+.case-metric { border-top:0; border-left:1px solid var(--rule); margin:0; padding:0 0 0 .7em; }
+
+  .split-cases { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4%; align-self:start; min-height:0; }
+  .split-cases .pj { display:flex; flex-direction:column; min-width:0; margin:0; }
+  .split-cases .pj dl { flex:1; }
+  .split-result { display:grid; gap:.18em; padding:.74em .9em; border-top:1px solid var(--rule); background:var(--panel); min-height:7.1em; align-content:start; }
+  .split-result strong { font-size:1.55em; color:var(--ink); }
+  .split-result span { font-size:.82em; color:var(--ink-2); }
 </style>
 </head>
 <body>
@@ -212,7 +219,7 @@
   </div>
 </div>
 <div class="slide career openpath-case">
-  <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (1/5)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
+  <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (1/4)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
   <h1 class="headline">UX/UI 포트폴리오 운영, 후속 2개 과정 심사 합격</h1>
   <div class="layout">
     <div class="project-set"><div class="pj">
@@ -225,7 +232,7 @@
   </div>
 </div>
 <div class="slide career openpath-case">
-  <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (2/5)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
+  <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (2/4)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
   <h1 class="headline">부트캠프 2개 과정의 모집 경로를 홈과 메뉴로 확대</h1>
   <div class="layout">
     <div class="project-set"><div class="pj">
@@ -238,20 +245,7 @@
   </div>
 </div>
 <div class="slide career openpath-case">
-  <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (3/5)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
-  <h1 class="headline">사용자 역할에 맞춰 원격훈련 LMS 3개 모듈 오픈</h1>
-  <div class="layout">
-    <div class="project-set"><div class="pj">
-      <h3>고용노동부 원격훈련 LMS 이관<span>2026</span></h3>
-      <dl><dt>Problem</dt><dd>학습자·강사·운영팀이 맡는 업무와 필요한 권한이 달랐습니다.</dd><dt>Action</dt><dd>역할별로 기능과 권한을 나누고, 업체와 일정을 조율하며 예외 상황을 테스트했습니다.</dd></dl>
-
-
-    </div></div>
-    <div class="case-support"><aside class="case-metrics" aria-label="핵심 성과"><p>핵심 성과</p><div class="case-metric"><strong>3개</strong><span>LMS 모듈 오픈</span></div></aside></div>
-  </div>
-</div>
-<div class="slide career openpath-case">
-  <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (4/5)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
+  <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (3/4)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
   <h1 class="headline">OPEN SQUARE 2026, 오픈패스 하반기 판매 1위</h1>
   <div class="layout">
     <div class="project-set"><div class="pj">
@@ -264,17 +258,9 @@
   </div>
 </div>
 <div class="slide career openpath-case">
-  <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (5/5)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
-  <h1 class="headline">멤버십 뉴스레터 평균 오픈율 24.1% → 31.9%</h1>
-  <div class="layout">
-    <div class="project-set"><div class="pj">
-      <h3>멤버십 구독자 활성화<span>2025 ~ 2026</span></h3>
-      <dl><dt>Problem</dt><dd>멤버가 구독 기간 동안 꾸준히 이용할 콘텐츠가 필요했습니다.</dd><dt>Action</dt><dd>뉴스레터 제목·발송 시간·분량·수신 그룹을 개선하고 분기별 세미나를 운영했습니다.</dd></dl>
-
-      <p class="case-links"><a href="https://www.openpath.kr/membership" target="_blank" rel="noopener">오픈패스 멤버십</a></p>
-    </div></div>
-    <div class="case-support"><aside class="case-metrics" aria-label="핵심 성과"><p>핵심 성과</p><div class="case-metric"><strong>24.1% → 31.9%</strong><span>평균 뉴스레터 오픈율 · 3~5월 대비 6~8월</span></div><div class="case-metric"><strong>4회</strong><span>분기별 멤버십 세미나 운영</span></div></aside></div>
-  </div>
+  <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (4/4)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
+  <h1 class="headline">LMS 이관과 멤버십 구독자 활성화</h1>
+<div class="split-cases"><section class="pj"><h3>원격훈련 LMS 이관<span>2026</span></h3><dl><dt>Problem</dt><dd>학습자·강사·운영팀에 필요한 기능과 권한이 달랐습니다.</dd><dt>Action</dt><dd>역할별 기능과 권한을 설계하고, 이관 일정을 조율하며 예외 상황을 테스트했습니다.</dd></dl><div class="split-result"><strong>3개 모듈 오픈</strong></div></section><section class="pj"><h3>멤버십 구독자 활성화<span>2025 ~ 2026</span></h3><dl><dt>Problem</dt><dd>멤버가 구독 기간 동안 꾸준히 이용할 콘텐츠가 필요했습니다.</dd><dt>Action</dt><dd>뉴스레터 제목·발송 시간·분량·수신 그룹을 개선하고 분기별 세미나를 운영했습니다.</dd></dl><div class="split-result"><strong>24.1% → 31.9%</strong><span>뉴스레터 평균 오픈율 · 3~5월 대비 6~8월</span><span><b>4회</b> · 분기별 멤버십 세미나 운영</span></div></section></div>
 </div>
 <div class="slide career media with-context">
   <header class="mast"><p class="kicker">Career 2 - goorm (EDU BIZ) (1/4)</p><p class="meta">2022.12 ~ 2025.06 (2년 7개월) | PM, Contents Dev Manager</p></header>
