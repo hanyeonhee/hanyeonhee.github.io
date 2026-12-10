@@ -186,12 +186,13 @@
   .case-support.cohort .case-metric { align-content:start; }
   .case-support.cohort .case-metric+.case-metric { border-top:0; border-left:1px solid var(--rule); margin:0; padding:0 0 0 .7em; }
 
-  .split-cases { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4%; align-self:start; min-height:0; }
-  .split-cases .pj { display:flex; flex-direction:column; min-width:0; margin:0; }
+  .split-cases { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:4%; row-gap:0; align-self:start; min-height:0; }
+  .split-cases .pj { display:grid; grid-template-rows:subgrid; grid-row:span 3; min-width:0; margin:0; }
   .split-cases .pj dl { flex:1; }
   .split-result { display:grid; gap:.18em; padding:.74em .9em; border-top:1px solid var(--rule); background:var(--panel); min-height:7.1em; align-content:start; }
   .split-result strong { font-size:1.55em; color:var(--ink); }
   .split-result span { font-size:.82em; color:var(--ink-2); }
+  .split-result span b { color:var(--ink); }
 </style>
 </head>
 <body>
@@ -260,7 +261,7 @@
 <div class="slide career openpath-case">
   <header class="mast"><p class="kicker">Career 1 - DUOTONE (OPENPATH) (4/4)</p><p class="meta">2025.07 ~ 현재 | Senior PM (2026.07 진급)</p></header>
   <h1 class="headline">LMS 이관과 멤버십 구독자 활성화</h1>
-<div class="split-cases"><section class="pj"><h3>원격훈련 LMS 이관<span>2026</span></h3><dl><dt>Problem</dt><dd>학습자·강사·운영팀에 필요한 기능과 권한이 달랐습니다.</dd><dt>Action</dt><dd>역할별 기능과 권한을 설계하고, 이관 일정을 조율하며 예외 상황을 테스트했습니다.</dd></dl><div class="split-result"><strong>3개 모듈 오픈</strong></div></section><section class="pj"><h3>멤버십 구독자 활성화<span>2025 ~ 2026</span></h3><dl><dt>Problem</dt><dd>멤버가 구독 기간 동안 꾸준히 이용할 콘텐츠가 필요했습니다.</dd><dt>Action</dt><dd>뉴스레터 제목·발송 시간·분량·수신 그룹을 개선하고 분기별 세미나를 운영했습니다.</dd></dl><div class="split-result"><strong>24.1% → 31.9%</strong><span>뉴스레터 평균 오픈율 · 3~5월 대비 6~8월</span><span><b>4회</b> · 분기별 멤버십 세미나 운영</span></div></section></div>
+<div class="split-cases"><section class="pj"><h3>원격훈련 LMS 이관<span>2026</span></h3><dl><dt>Problem</dt><dd>학습자·강사·운영팀에 필요한 기능과 권한이 달랐습니다.</dd><dt>Action</dt><dd>수강자·강사·관리자별 기능과 권한을 설계하고, 이관 일정을 조율했습니다. AI로 만든 테스트 데이터로 예외 상황을 검수했습니다.</dd></dl><div class="split-result"><strong>3개 모듈 오픈</strong><span><b>VOD 보호</b> · DRM 적용</span><span><b>운영 현황</b> · 관리자 첫 화면에서 가입·방문·결제·과정 현황 확인</span><span><b>강의 탐색</b> · 검색 결과를 최신순·인기순으로 정렬</span></div></section><section class="pj"><h3>멤버십 구독자 활성화<span>2025 ~ 2026</span></h3><dl><dt>Problem</dt><dd>멤버가 구독 기간 동안 꾸준히 이용할 콘텐츠가 필요했습니다.</dd><dt>Action</dt><dd>뉴스레터 제목·발송 시간·분량·수신 그룹을 개선하고 분기별 세미나를 운영했습니다.</dd></dl><div class="split-result"><strong>24.1% → 31.9%</strong><span>뉴스레터 평균 오픈율 · 3~5월 대비 6~8월</span><span><b>4회</b> · 분기별 멤버십 세미나 운영</span></div></section></div>
 </div>
 <div class="slide career media with-context">
   <header class="mast"><p class="kicker">Career 2 - goorm (EDU BIZ) (1/4)</p><p class="meta">2022.12 ~ 2025.06 (2년 7개월) | PM, Contents Dev Manager</p></header>
