@@ -1,285 +1,189 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>한연희 | PM</title>
-<meta name="description" content="PM 한연희 이력서">
+<meta name="description" content="교육 상품·학습 플랫폼 PM 한연희의 이력서">
+<title>한연희 | 교육 상품·학습 플랫폼 PM</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-  /* Editorial master: shared column grid, consistent hierarchy and baseline rhythm */
-  :root { --ink:#191b1e; --ink-2:#41464b; --ink-3:#686f75; --rule:#c9cdd0; --rule-2:#e0e3e5; --blue:#1a56db; }
-  * { box-sizing:border-box; }
-  html { font-size:15px; }
-  body { margin:0; background:#e8eaeb; color:var(--ink); font-family:"Pretendard",sans-serif; line-height:1.52; word-break:keep-all; font-variant-numeric:tabular-nums; }
-  p, li, dd, td { text-wrap:pretty; }
-  a { color:inherit; text-decoration:none; }
-  a.l { color:var(--blue); text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px; }
-  a.l b { color:inherit; }
-  ul { margin:0; padding:0; list-style:none; }
-  b { font-weight:700; color:var(--ink); }
-  .sheet { width:210mm; height:297mm; margin:24px auto; background:#fff; padding:15mm 17mm 11mm; position:relative; box-shadow:0 2px 9px rgba(20,25,30,.10); }
-  .who { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:6mm; align-items:end; padding:1mm 0 5.5mm; }
-  .who h1 { margin:0; font-size:2.12rem; font-weight:800; letter-spacing:-.035em; line-height:1.07; }
-  .who .role { margin:.5rem 0 0; font-size:.89rem; color:var(--ink-2); font-weight:500; }
-  .who dl { margin:0; display:grid; grid-template-columns:auto auto; gap:.12rem .9rem; font-size:.76rem; line-height:1.43; }
-  .who dt { color:var(--ink-3); font-weight:600; }
-  .who dd { margin:0; color:var(--ink-2); }
-  .row { display:grid; grid-template-columns:24mm minmax(0,1fr); column-gap:6mm; padding:4mm 0; border-top:1px solid var(--rule); }
-  .row:first-of-type { border-top:1.5px solid var(--ink); }
-  .row > h2 { margin:0; font-size:.9rem; font-weight:800; line-height:1.4; letter-spacing:-.012em; }
-  .summary { margin:0; font-size:.86rem; color:var(--ink-2); line-height:1.55; }
-  .job + .job { margin-top:3mm; padding-top:3mm; border-top:1px solid var(--rule-2); }
-  .job-h { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:baseline; gap:.7rem; }
-  .job-h h3 { margin:0; font-size:1.02rem; font-weight:800; line-height:1.35; letter-spacing:-.012em; }
-  .job-h h3 small { font-weight:500; font-size:.8rem; color:var(--ink-2); margin-left:.5rem; letter-spacing:normal; }
-  .job-h p { margin:0; font-size:.76rem; color:var(--ink-2); white-space:nowrap; }
-  .job-h p span { color:var(--ink-3); }
-  .experience-cont .job:first-child .job-h h3 { opacity:.65; }
-  .what { margin:.12rem 0 .45rem; font-size:.75rem; color:var(--ink-3); }
-  .dash li { position:relative; padding-left:.78rem; font-size:.81rem; color:var(--ink-2); margin:.1rem 0; line-height:1.5; }
-  .dash li::before { content:""; position:absolute; left:0; top:.72em; width:.31rem; height:1px; background:var(--ink-3); }
-  .proj { margin-top:2.2mm; }
-  .proj + .proj { margin-top:2.1mm; padding-top:1.5mm; border-top:1px solid var(--rule-2); }
-  .proj h4 { margin:0 0 .25rem; font-size:.85rem; line-height:1.4; font-weight:800; display:flex; justify-content:space-between; align-items:baseline; gap:.7rem; }
-  .proj h4 span { font-weight:500; font-size:.73rem; color:var(--ink-3); white-space:nowrap; }
-  .proj dl { margin:0; display:grid; grid-template-columns:3.55rem minmax(0,1fr); gap:.1rem .55rem; font-size:.8rem; line-height:1.5; }
-  .proj dt { font-size:.7rem; font-weight:600; color:var(--ink-3); padding-top:.1rem; }
-  .proj dt:last-of-type { color:var(--ink); font-weight:700; }
-  .proj dd { margin:0; color:var(--ink-2); }
-  table { width:100%; border-collapse:collapse; font-size:.81rem; line-height:1.48; }
-  td { padding:.19rem 0; vertical-align:top; color:var(--ink-2); }
-  td.y { width:24mm; color:var(--ink-3); white-space:nowrap; }
-  td.k { width:30mm; color:var(--ink); font-weight:700; }
-  @page { size:A4; margin:0; }
-  @media print {
-    body { background:#fff; }
-    .sheet { margin:0; box-shadow:none; break-after:page; break-inside:avoid; height:297mm; overflow:hidden; }
-    .sheet:last-child { break-after:auto; }
-  }
-  @media screen { .experience-cont > h2 { visibility:hidden; } }
-  @media screen and (max-width:820px) {
-    .experience-cont > h2 { display:none; }
-    .sheet { width:auto; height:auto; margin:0; padding:1.4rem 1.1rem; }
-    .row, .who { grid-template-columns:1fr; row-gap:.6rem; }
-    .job-h { grid-template-columns:minmax(0,1fr); gap:.18rem; }
-    .job-h p { white-space:normal; }
-    td.y, td.k { width:6.5rem; }
-    .who dl { justify-content:start; }
-  }
+:root{--ink:#15171c;--text:#323743;--muted:#55606b;--rule:#d8dce4;--cobalt:#2855d9;--paper:#fff;--base:#f2f4f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:15px/1.65 Pretendard,"Noto Sans CJK KR","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{width:min(100% - 36px,820px);margin:32px auto 48px}
+.sheet{background:var(--paper);padding:42px 54px 30px;margin-bottom:14px;border:1px solid var(--rule)}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:.17em}
+a:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px}
+p,h1,h2,h3,h4,ul,dl,dd{margin:0}
+.hero{border-top:3px solid var(--cobalt);padding-top:18px}
+.overline,.section-label,.mini{color:var(--cobalt);font-weight:750;letter-spacing:.08em;font-size:.79em}
+.overline{margin-bottom:5px}
+h1{font-size:3.05em;line-height:1.07;letter-spacing:-.065em;font-weight:820}
+.role{font-size:1.21em;font-weight:730;margin:6px 0 7px;letter-spacing:-.025em}
+.intro{color:var(--text);max-width:54ch;margin-bottom:10px}
+.links{display:flex;flex-wrap:wrap;gap:.15em 1.05em;color:var(--muted);font-size:.89em}
+.links a,.external{border-bottom:1px solid var(--rule)}
+section{margin-top:22px}
+.section-head{display:flex;align-items:baseline;gap:.65em;padding-top:7px;border-top:1px solid var(--rule);margin-bottom:9px}
+h2{font-size:1.16em;line-height:1.25;font-weight:800;letter-spacing:-.015em;color:var(--cobalt)}
+.job{margin-top:14px}
+.job+.job{border-top:1px solid var(--rule);padding-top:10px}
+.job-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;column-gap:1.05em}
+h3{font-size:1.13em;line-height:1.3;font-weight:800;letter-spacing:-.025em}
+.job-info{color:var(--muted);font-size:.89em;margin:.17em 0 .39em}
+.time{color:var(--muted);font-size:.83em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.entry{margin-top:.95em}
+.entry h4{font-size:1em;letter-spacing:-.012em;font-weight:760;margin-bottom:.04em}
+.entry p,.short-list,.facts{color:var(--text)}
+.star{color:var(--muted);font-size:.8em;font-weight:800;letter-spacing:.01em;display:inline-block;margin-right:.4em;white-space:nowrap}.star.result{color:var(--cobalt)}.star:not(:first-child){border-left:1px solid var(--rule);padding-left:.4em;margin-left:.1em}.entry p+p{margin-top:.35em}
+strong{font-weight:770;color:var(--ink)}
+.mark{color:var(--cobalt)}
+.source{display:inline-block;color:var(--muted);font-weight:550;font-size:.82em;letter-spacing:0;margin-inline-start:.55em;white-space:nowrap}
+.source::after{content:" ↗";color:var(--cobalt)}
+.short-list{padding-left:1.08em;margin:.15em 0 0}
+.short-list li{padding-left:.12em;margin:.22em 0}
+.short-list li::marker{color:var(--cobalt);font-size:.8em}
+.cont{display:flex;justify-content:space-between;align-items:center;border-top:3px solid var(--cobalt);padding-top:8px}
+.cont b{font-size:1.04em}
+.cont+.res-section{margin-top:12px}
+.facts{display:grid;grid-template-columns:max-content 1fr;column-gap:.8em;row-gap:.34em}
+.facts dt{font-weight:570;font-variant-numeric:tabular-nums;color:var(--muted);font-size:.89em;padding-top:.07em}
+.facts dd{min-width:0}
+footer{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--rule);padding-top:6px;margin-top:13px;color:var(--muted);font-size:.77em;letter-spacing:.04em}
+@media(max-width:600px){main{width:100%;margin:0}.sheet{padding:27px 22px;border:0;margin:0}.sheet+.sheet{border-top:8px solid var(--base)}body{font-size:14px}.job-head{display:block}.facts{column-gap:.65em}.role{font-size:1.1em}}
+@page{size:A4;margin:0}
+@media print{
+ html,body{background:#fff}
+ body{font-size:10.05pt;line-height:1.58;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ main{width:210mm;margin:0}
+ .sheet{width:210mm;height:297mm;display:flex;flex-direction:column;border:0;margin:0;padding:13mm 16mm 10mm;break-after:page}
+ .sheet:last-child{break-after:auto}
+ .hero{padding-top:13px}
+ section{margin-top:19px}
+ .section-head{margin-bottom:9px}
+ .job{margin-top:11px}
+ .entry{margin-top:.9em}
+ footer{margin-top:auto}
+}
 
-  /* Print-first visual hierarchy; no content or section order changes. */
-  :root { --ink:#17242f; --ink-2:#334550; --ink-3:#526571; --rule:#b9c8d2; --rule-2:#dce5eb; --blue:#22538d; }
-  body { background:#e8edf1; }
-  .who { padding-top:.9mm; padding-bottom:4.8mm; }
-  .who h1 { font-size:2.26rem; letter-spacing:-.045em; }
-  .who .role { margin-top:.44rem; font-weight:650; }
-  .row:first-of-type { border-top-color:var(--blue); }
-  .row > h2 { color:var(--blue); letter-spacing:.025em; font-size:.83rem; }
-  .job-h { column-gap:.52rem; }
-  .job-h h3 { line-height:1.31; }
-  .job-h h3 small { font-weight:550; }
-  .summary { text-wrap:pretty; }
-  .what { color:var(--ink-3); }
-  .proj h4 { gap:.48rem; text-wrap:pretty; }
-  .proj dt { color:var(--ink-3); }
-  .proj dd b, .dash b { color:#183b60; }
-  .proj dd, .dash li, .summary, td, .who dd { overflow-wrap:anywhere; }
-  .proj dd b { font-weight:750; }
-  @media screen and (max-width:820px) {
-    .sheet+.sheet { border-top:8px solid #e8edf1; }
-    .who .role { margin-top:.35rem; }
-    .who dl { column-gap:.65rem; }
-    .job-h h3 small { margin-left:.36rem; }
-    .row > h2 { padding-bottom:.14rem; }
-    .proj dl { grid-template-columns:3.13rem minmax(0,1fr); }
-    .proj h4 { align-items:start; }
-    td.y,td.k { width:5.4rem; }
-  }
-  @media print { body { background:#fff; } }
-
-  @media print { .sheet { padding-top:12mm; } .sheet > .body { zoom:.96; } .sheet .row { padding-top:3.3mm; padding-bottom:3.3mm; } .sheet:first-child .who { padding-bottom:3.5mm; } .sheet:first-child .proj + .proj { margin-top:1.7mm; padding-top:1.1mm; } .sheet:first-child .proj dl { line-height:1.43; } }
-  .education td.y { width:32mm; padding-right:.55rem; }
-  .education td { padding-top:.23rem; padding-bottom:.23rem; }
-  @media screen and (max-width:450px) {
-    .education tr { display:block; padding:.25rem 0; }
-    .education td { display:block; width:auto; padding:.04rem 0; }
-  }
+.stargrid{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:3px 9px;margin:5px 0 0;color:var(--text);align-items:baseline}
+.stargrid dt{font-size:.77em;color:var(--muted);font-weight:730;letter-spacing:.015em}
+.stargrid dt:last-of-type{color:var(--cobalt)}
+.stargrid dd{line-height:1.54;min-width:0}.entry h4{margin-bottom:5px}
+@media(max-width:600px){.stargrid{grid-template-columns:1fr;gap:3px}.stargrid dt{margin-top:4px}.stargrid dd{margin-bottom:3px}}
+@media print{
+ .hero{padding-top:10px}
+ .intro{margin-bottom:7px}.links{font-size:.86em}
+ section{margin-top:16px}.job{margin-top:9px}
+ .entry{margin-top:.66em}
+ .stargrid{column-gap:7px;row-gap:1px;margin-top:2px;grid-template-columns:6.15em minmax(0,1fr)}
+ .stargrid dd{line-height:1.5}
+ .entry h4{margin-bottom:2px}.short-list li{margin:.15em 0}
+}
 </style>
 </head>
 <body>
-
+<main aria-label="한연희 이력서">
 <div class="sheet">
-  <div class="body">
-    <div class="who">
-      <div>
-        <h1>한연희</h1>
-        <p class="role">상품·플랫폼 기획 PM, 경력 5년 7개월</p>
-      </div>
-      <dl>
-        <dt>이메일</dt><dd><a class="l" href="mailto:jess0884@gmail.com" target="_blank" rel="noopener">jess0884@gmail.com</a></dd>
-        <dt>포트폴리오</dt><dd><a class="l" href="https://hanyeonhee.github.io/portfolio.pdf" target="_blank" rel="noopener">포트폴리오 PDF</a></dd>
-        <dt>GitHub</dt><dd><a class="l" href="https://github.com/hanyeonhee" target="_blank" rel="noopener">github.com/hanyeonhee</a></dd>
-        <dt>블로그</dt><dd><a class="l" href="https://jessicayeonheehan.medium.com/" target="_blank" rel="noopener">jessicayeonheehan.medium.com</a></dd>
-      </dl>
+<header class="hero">
+  <p class="overline">PRODUCT · PLATFORM</p>
+  <h1>한연희</h1>
+  <p class="role">교육 상품·학습 플랫폼 PM <span class="mini">/</span> 경력 5년 7개월</p>
+  <p class="intro">실무 교육 상품의 기획·모집·운영을 맡고, 수강생 피드백과 판매·이용 데이터를 다음 과정과 플랫폼 개선에 반영해 왔습니다.</p>
+  <nav class="links" aria-label="연락처와 작업 링크">
+    <a href="mailto:jess0884@gmail.com">jess0884@gmail.com</a>
+    <a href="https://hanyeonhee.github.io/portfolio.pdf">포트폴리오 PDF</a>
+    <a href="https://github.com/hanyeonhee">GitHub</a>
+    <a href="https://jessicayeonheehan.medium.com/">블로그</a>
+  </nav>
+</header>
+<section aria-labelledby="experience">
+  <div class="section-head"><h2 id="experience">Experience</h2></div>
+  <article class="job">
+    <div class="job-head"><h3>DUOTONE · OPENPATH</h3><p class="time">2025.07–현재</p></div>
+    <p class="job-info">PM · 2026.07 Senior PM 진급 | <a class="external" href="https://openpath.kr/">디자이너 실무 교육 플랫폼</a></p>
+    <div class="entry">
+      <h4>국비 UX/UI 포트폴리오 과정 기획·운영 <a class="source" href="https://hanyeonhee.github.io/portfolio.pdf#page=3">포트폴리오</a><a class="source" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000539482&amp;tracseTme=1&amp;cstmConsTme=&amp;crseTracseSe=C0061&amp;trainstCstmrId=500044296633&amp;tracseReqstsCd=&amp;focusId=">고용24</a></h4><dl class="stargrid"><dt>Context / Task</dt><dd>훈련생 23명 중 경력자 14명, 실무자 수준에 적합한 국비 과정 필요.</dd><dt>Approach</dt><dd>1~5년차 대상 24일·192시간 프로젝트 과정 설계. 홈·전용 메뉴에서 지원 경로 개선. 전년도 지원 33명 → 실제 참여 24명(73%) 기반 모집 전망 및 대응 제안.</dd><dt>Outcome</dt><dd><strong class='mark'>23명 수료 · 만족도 4.6/5</strong>, 과정 편성·운영 4.8/5, 훈련이수자평가 B등급. 후속 2개 과정 심사 합격. <a class='external' href='https://openpath.kr/event/view/portfolio-2027-1'>2027년 포트폴리오 과정</a>의 전신.</dd></dl>
     </div>
-
-    <section class="row">
-      <h2>Summary</h2>
-      <p class="summary">교육 상품과 학습 플랫폼을 기획하며 모집부터 학습 운영까지의 문제를 사용자 의견과 데이터로 풀어온 PM입니다. 컨퍼런스와 국비 훈련 과정, LMS를 기획·운영하고, 이전 회차의 결과를 다음 상품과 운영 방식에 반영해 왔습니다.</p>
-    </section>
-
-    <section class="row">
-      <h2>Experience</h2>
-      <div>
-        <article class="job">
-          <div class="job-h"><h3>DUOTONE 오픈패스<small>PM (2026.07부터 Senior PM)</small></h3><p>2025.07 ~ 현재 <span>(1년 5개월)</span></p></div>
-          <p class="what">디자이너 실무 교육 플랫폼 <a class="l" href="https://openpath.kr/" target="_blank" rel="noopener">OPENPATH</a></p>
-          <ul class="dash">
-            <li>2025.07 Junior PM: <a class="l" href="https://openpath.kr/lecturedetail/P1000000086" target="_blank" rel="noopener">오픈스퀘어 2025</a>, <a class="l" href="https://blog.openpath.kr/디자인-러닝-클럽-인터뷰-혼자였다면-포기했을지도-몰라요-62750" target="_blank" rel="noopener">디자인러닝클럽</a> 2기 공동 기획</li>
-            <li>2026.07 Senior PM 진급: 동료와 함께 <a class="l" href="https://blog.openpath.kr/open-square-2026-recap" target="_blank" rel="noopener">오픈스퀘어 2026</a> 기획과 운영</li>
-          </ul>
-          <div class="proj">
-            <h4><strong style="font-weight:inherit">고용노동부 집체훈련 「<a class="l" href="https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000539482&amp;tracseTme=1&amp;cstmConsTme=&amp;crseTracseSe=C0061&amp;trainstCstmrId=500044296633&amp;tracseReqstsCd=&amp;focusId=" target="_blank" rel="noopener">실무 프로젝트 UXUI 포트폴리오</a>」</strong><span>2025 ~ 2026</span></h4>
-            <dl>
-              <dt>Problem</dt><dd>훈련생 23명 중 경력자 14명, 그중 UX/UI 계열 1~5년차가 가장 많음</dd>
-              <dt>Action</dt><dd>1~5년차 실무자 수준에 맞춘 24일(192시간) 실무 프로젝트 과정 기획·운영</dd>
-              <dt>Result</dt><dd>훈련생 <b>23명 수료</b>. 만족도 <b>4.6/5</b>(22명 중 21명 추천), 과정 편성과 운영 4.8/5. 훈련이수자평가 <b>B등급</b>, 후속 <b>디자인 시스템·포트폴리오 과정 모두 심사 합격</b>. <a class="l" href="https://openpath.kr/event/view/portfolio-2027-1" target="_blank" rel="noopener">2027년 포트폴리오 과정</a>의 전신</dd>
-              <dd style="grid-column:2"><ul class="dash"><li><b>과정 지원 경로:</b> 홈 상단에서 두 과정을 비교하고 전용 메뉴로 이동하도록 지원 경로 개선</li><li><b><a class="l" href="https://hanyeonhee.github.io/portfolio.pdf#page=3" target="_blank" rel="noopener">모집 전망:</a></b> 전년 지원자 33명 중 실제 참여 24명(73%)을 바탕으로 참여 인원 추정 · 마감 전 대응 제안</li></ul></dd>
-            </dl>
-          </div>
-          <div class="proj">
-            <h4><a class="l" href="https://blog.openpath.kr/open-square-2026-recap" target="_blank" rel="noopener">디자이너 컨퍼런스 오픈스퀘어 2026</a><span>2025 ~ 2026</span></h4>
-            <dl>
-              <dt>Problem</dt><dd>2025년 회고에서 유명 연사는 모객에, 실무 세션은 만족도에 도움이 됐음을 확인. 환불과 미결제로 이탈한 고객도 있었음</dd>
-              <dt>Action</dt><dd>동료와 프로그램·판매 방식 공동 기획. 연사 7명과 패널토크 2회 구성, 단계별 얼리버드 유지 및 다시보기 단독 상품 출시</dd>
-              <dt>Result</dt><dd>팀 판매 결과: 25일간 <b>구매자 123명·판매액 약 986만 원</b></dd>
-            </dl>
-          </div>
-          <div class="proj">
-            <h4><strong style="font-weight:inherit"><a class="l" href="https://www.openpath.kr/membership" target="_blank" rel="noopener">연간 VOD 멤버십</a> 운영</strong><span>2025 ~ 2026</span></h4>
-            <dl>
-              <dt>Problem</dt><dd>자체 VOD의 단건 구매 부담을 낮추고, 연간 구독 중에도 꾸준히 이용할 이유가 필요</dd>
-              <dt>Action</dt><dd>연간 VOD 멤버십 운영. 월간 뉴스레터의 제목·발송 시점·수신 대상을 조정하고, 최신 실무 주제는 분기별 세미나로 제공</dd>
-              <dt>Result</dt><dd>뉴스레터 평균 오픈율 <b>+5.4%p</b> (24.1% → 29.5%, 2026년 3~5월 대비 6~11월). 분기별 세미나 <b>4회</b> 운영</dd>
-            </dl>
-          </div>
-          <div class="proj">
-            <h4>고용노동부 원격훈련 LMS 이관<span>2026</span></h4>
-            <dl>
-              <dt>Problem</dt><dd>학습자·강사·운영팀에 필요한 기능이 달랐고, 유료 VOD의 무단 공유 위험을 줄일 필요가 있었음</dd>
-              <dt>Action</dt><dd>학습자·강사·관리자별 3개 모듈 설계 및 이관 일정 조율.<br>이관 검수 2회 참여. AI로 Figma·소스 코드·기존 사이트를 대조하고, 실제 동작과 예외는 팀이 최종 확인</dd>
-              <dt>Result</dt><dd><b>LMS 3개 모듈 오픈</b> 및 유료 VOD에 DRM 적용으로 시청 권한 제한</dd>
-              <dt>Next</dt><dd>2028년 원격훈련 운영을 목표로 2027년 4월 과정심사 신청 준비 중</dd>
-            </dl>
-          </div>
-        </article>
-
-        <article class="job">
-          <div class="job-h"><h3>goorm (EDU BIZ)<small>콘텐츠 개발 매니저</small></h3><p>2022.12 ~ 2025.06 <span>(2년 7개월)</span></p></div>
-          <p class="what">SW 교육 플랫폼 <a class="l" href="https://www.goorm.io/" target="_blank" rel="noopener">goorm</a></p>
-          <ul class="dash">
-            <li>KDT 딥다이브 <a class="l" href="https://deepdive.goorm.io/product-design" target="_blank" rel="noopener"><b>프로덕트 디자이너 과정</b></a> 기획 (<a class="l" href="https://ktcloud-techup.com/product-design/" target="_blank" rel="noopener">kt cloud TECH UP 프로덕트 디자인 과정</a>의 전신)</li>
-            <li>KDT 국비 훈련 과정 제안과 콘텐츠 개발 (<a class="l" href="https://deepdive.goorm.io/" target="_blank" rel="noopener">구름톤 딥다이브</a>, <a class="l" href="https://blog.goorm.io/kakaotech_bootcamp/" target="_blank" rel="noopener">카카오 테크 부트캠프</a> 등, 팀)</li>
-            <li>회차별 만족도 조사, 수료생 피드백, 강사 인터뷰로 교육 품질 개선</li>
-            <li>강사 면접, 시험 출제, 중간·기말 평가, 팀 프로젝트 심사에 직접 참여</li>
-            <li><a class="l" href="https://edu.goorm.io/" target="_blank" rel="noopener">구름EDU</a> 유료 강의 기획부터 검수까지 전담, 제휴 학습 상품 <a class="l" href="https://blog.goorm.io/udemyinflearnroute/" target="_blank" rel="noopener">ROUTE</a> 기획</li>
-          </ul>
-          <div class="proj">
-            <h4><strong style="font-weight:inherit">단기 심화 과정 <a class="l" href="https://linkareer.com/activity/215265" target="_blank" rel="noopener">PROFECT</a> (약 2개월, 오프라인)</strong><span>2024 ~ 2025</span></h4>
-            <dl>
-              <dt>Problem</dt><dd>KDT 수료생이 실무형 팀 프로젝트 경험 부족을 지적</dd>
-              <dt>Action</dt><dd>강의 대신 100% 팀 프로젝트로 진행하는 풀스택·클라우드 엔지니어링 과정 제안. 과정 구조, 커리큘럼 기획 및 운영 전담</dd>
-              <dt>Result</dt><dd><b>팀 프로젝트 중심 단기 과정 신규 개설·운영</b>(2024~2025)</dd>
-            </dl>
-          </div>
-        </article>
-      </div>
-    </section>
-  </div>
+    <div class="entry">
+      <h4>오픈스퀘어 2026 공동 기획·운영 <a class="source" href="https://blog.openpath.kr/open-square-2026-recap">프로젝트 자료</a></h4><dl class="stargrid"><dt>Context / Task</dt><dd>2025년 회고와 설문에서 실무 사례·도구 시연 선호 확인.</dd><dt>Approach</dt><dd>회고를 2026년 프로그램·판매 방식에 반영, 연사 7명·패널토크 2회 구성, 얼리버드 및 다시보기 단독 상품 운영.</dd><dt>Outcome</dt><dd>25일간 팀 판매 <strong class='mark'>구매자 123명 · 약 986만 원</strong>.</dd></dl>
+    </div>
+    <div class="entry">
+      <h4>연간 VOD 멤버십 운영 <a class="source" href="https://www.openpath.kr/membership">서비스</a></h4><dl class="stargrid"><dt>Context / Task</dt><dd>연간 구독자 재방문 유도.</dd><dt>Approach</dt><dd>뉴스레터 제목·발송 시점·수신 대상 조정, 분기별 세미나 4회 운영.</dd><dt>Outcome</dt><dd>평균 오픈율 <strong class='mark'>24.1% → 29.5%(+5.4%p)</strong> (2026년 3~5월 대비 6~11월 발송별 평균).</dd></dl>
+    </div>
+    <div class="entry">
+      <h4>원격훈련 LMS 이관</h4><dl class="stargrid"><dt>Context / Task</dt><dd>역할별 기능·권한 구분 및 유료 VOD 보호 필요.</dd><dt>Approach</dt><dd>학습자·강사·관리자별 기능·권한 설계, 이관 일정 조율 및 AI 활용 검수 2회.</dd><dt>Outcome</dt><dd>팀 <strong class='mark'>LMS 3개 모듈 오픈</strong>, DRM 적용. 2028년 운영 목표로 2027년 4월 과정심사 신청 준비.</dd></dl>
+    </div>
+    <div class="entry">
+      <p class="job-info">2025년 Junior PM으로 <a class="external" href="https://openpath.kr/lecturedetail/P1000000086">오픈스퀘어 2025</a>·<a class="external" href="https://blog.openpath.kr/디자인-러닝-클럽-인터뷰-혼자였다면-포기했을지도-몰라요-62750">디자인러닝클럽 2기</a> 공동 기획.</p>
+    </div>
+  </article>
+  <article class="job">
+    <div class="job-head"><h3>goorm · EDU BIZ</h3><p class="time">2022.12–2025.06</p></div>
+    <p class="job-info">콘텐츠 개발 매니저 | <a class="external" href="https://www.goorm.io/">SW 교육 플랫폼</a></p>
+    <ul class="short-list">
+      <li>KDT 프로덕트 디자이너 과정 기획(<a class="external" href="https://ktcloud-techup.com/product-design/">kt cloud TECH UP 과정</a> 전신). <a class="external" href="https://deepdive.goorm.io/">구름톤 딥다이브</a>·<a class="external" href="https://blog.goorm.io/kakaotech_bootcamp/">카카오 테크 부트캠프</a> 등 국비 훈련 과정 제안·콘텐츠 개발에 팀으로 참여.</li>
+      <li>회차별 만족도·수료생 피드백·강사 인터뷰로 과정 개선. 강사 면접·시험 출제·중간 및 기말 평가·팀 프로젝트 심사 참여.</li>
+      <li><a class="external" href="https://edu.goorm.io/">구름EDU</a> 유료 강의 기획·검수 전담, 제휴 학습 상품 <a class="external" href="https://blog.goorm.io/udemyinflearnroute/">ROUTE</a> 기획.</li>
+      <li>KDT 수료생의 팀 프로젝트 경험을 보완하기 위해 풀스택·클라우드 심화 과정 <a class="external" href="https://linkareer.com/activity/215265">PROFECT</a>를 제안. 약 2개월·100% 팀 프로젝트 과정으로 신규 개설하고 커리큘럼·운영 전담(2024~2025).</li>
+    </ul>
+  </article>
+</section>
+<footer><span>한연희 · Resume</span><span>01 / 02</span></footer>
 </div>
-
 <div class="sheet">
-  <div class="body">
-    <section class="row experience-cont" style="border-top:1.5px solid var(--ink)">
-      <h2>Experience</h2>
-      <div>
-        <article class="job">
-          <div class="job-h"><h3>goorm (EDU BIZ)</h3></div>
-          <div class="proj">
-            <h4><a class="l" href="https://tech.goorm.io/9oormthon-raid-spring-사내-해커톤-후기-푸르미를-만든-네-명의-구르/" target="_blank" rel="noopener">코딩 문제 변환 도구 ‘푸르미’ · 사내 해커톤 1위</a><span>2023</span></h4>
-            <dl>
-              <dt>Problem</dt><dd>입출력 처리 없이 풀이 로직에 집중하는 함수형 코딩 문제의 수요가 있었지만, 일반형에서 변환하는 데 건당 약 20분 소요</dd>
-              <dt>Action</dt><dd>사용자 설문을 제안해 함수형 선호도 <b>81%</b>를 확인. 4인 팀에서 문제 변환 자동화의 기획과 UI 디자인을 맡고, 팀 피드백으로 조작 흐름을 개선</dd>
-              <dt>Result</dt><dd>프로토타입 변환 시간 <b>건당 약 20분에서 1분 내외로 단축</b>, 사내 해커톤 5개 팀 중 <b>1위</b></dd>
-            </dl>
-          </div>
-          <div class="proj">
-            <h4><a class="l" href="https://tech.goorm.io/구름-사내-해커톤-9oormthonraid-summer가-우리에게-남긴-것/" target="_blank" rel="noopener">사내 해커톤 3위: 사업제안서 생성 서비스 'GPS'</a><span>2024</span></h4>
-            <dl>
-              <dt>Problem</dt><dd>사업제안서 작성이 특정 시즌에 몰리고 비슷한 내용을 매번 처음부터 다시 써야 함</dd>
-              <dt>Action</dt><dd>3인 팀(전략기획, 풀스택, 디자인)에서 UX와 UI 디자인 담당. 제안요청서 업로드, 목차, 항목별 초안, 발표자료로 서비스 흐름을 설계하고 사내 디자인 시스템(<a class="l" href="https://vapor-ui.goorm.io/" target="_blank" rel="noopener">Vapor GDS</a>)으로 시안 제작</dd>
-              <dt>Result</dt><dd>약 20시간 만에 RAG 기반 프로토타입 완성, 사내 해커톤 <b>3위</b>. 팀에서 사내 활용 가능성 확인</dd>
-            </dl>
-          </div>
-        </article>
-        <article class="job">
-          <div class="job-h"><h3>eBrain (OKKY)<small>콘텐츠 에디터 (프리랜서)</small></h3><p>2020.10 ~ 2022.04 <span>(1년 7개월)</span></p></div>
-          <p class="what">개발자 커뮤니티 <a class="l" href="https://okky.kr/" target="_blank" rel="noopener">OKKY</a> (회원 13만 명)</p>
-          <ul class="dash">
-            <li>월간 세미나, 개발자 컨퍼런스 <a class="l" href="https://okky.kr/articles/926634" target="_blank" rel="noopener">OKKYCON 2021 「협업의 기술」</a> 기획과 운영</li>
-            <li>세션 영상 <b>14편</b> 제작, 누적 조회수 <b>약 4.8만 회</b></li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="row">
-      <h2>Skills</h2>
-      <table>
-        <tr><td class="k">교육 상품 기획</td><td>컨퍼런스, 세미나, VOD, 국비 훈련 과정 기획부터 판매와 운영까지</td></tr>
-        <tr><td class="k">플랫폼 기획</td><td>LMS 3개 모듈 설계, 앱과 웹 서비스 기획</td></tr>
-        <tr><td class="k">데이터 기반 개선</td><td>판매, 결제, 발송 데이터로 성과를 확인하고 다음 회차에 반영</td></tr>
-        <tr><td class="k">데이터 분석 도구</td><td>Python: 실험 지표 재현·시각화 / R: 비율 신뢰구간 시각화(기초)</td></tr>
-        <tr><td class="k">AI 활용</td><td>생성형 AI 업무 자동화, AI 활용 QA</td></tr>
-        <tr><td class="k">도구, 어학</td><td>Figma, Notion, Google Workspace / 영어 OPIc IM3</td></tr>
-      </table>
-    </section>
-
-    <section class="row education">
-      <h2>Education</h2>
-      <table>
-        <tr><td class="y">2022.03–2022.11</td><td><a class="l" href="https://developeracademy.postech.ac.kr/academy-program" target="_blank" rel="noopener"><b>Apple Developer Academy @POSTECH 1기 수료</b></a></td></tr>
-        <tr><td class="y">2019.03–2020.02</td><td><a class="l" href="https://likelion.university/" target="_blank" rel="noopener"><b>멋쟁이사자처럼 7기 수료 @명지대학교 서울</b></a></td></tr>
-        <tr><td class="y">2018 ~ 2026</td><td><a class="l" href="https://www.mju.ac.kr/dcd/7327/subview.do" target="_blank" rel="noopener"><b>명지대학교</b> 디지털콘텐츠디자인학과</a> 졸업 (재직 병행)</td></tr>
-      </table>
-    </section>
-
-    <section class="row">
-      <h2>Awards &amp; Side Projects</h2>
-      <table>
-        <tr><td class="y">탐색 연구</td><td><a class="l" href="https://hanyeonhee.github.io/portfolio.pdf#page=12" target="_blank" rel="noopener"><b>대화형 LLM의 UX 리서치 분석 평가</b></a>: 6개 UX 과제·24개 기준으로 AI 응답을 원자료와 대조. 과업 완료와 정답을 분리해 평가</td></tr>
-        <tr><td class="y">2024</td><td><a class="l" href="https://jyami.tistory.com/160" target="_blank" rel="noopener"><b>Muse Diary</b></a>: Gemini API로 일기를 기록하고 음악을 추천하는 앱, Google 공모전 출품, PM<br><b><a class="l" href="https://github.com/geminiApiDevKorea" target="_blank" rel="noopener">GitHub 소스코드 공개</a></b> (<a class="l" href="https://github.com/geminiApiDevKorea/diary_flutter" target="_blank" rel="noopener">Flutter 앱</a> · <a class="l" href="https://github.com/geminiApiDevKorea/gem-api" target="_blank" rel="noopener">서버 API</a>) · <a class="l" href="https://youtu.be/lcMANrDdTSw" target="_blank" rel="noopener">시연 영상</a></td></tr>
-        <tr><td class="y">2022</td><td><a class="l" href="https://apps.apple.com/kr/app/merging/id6444030377" target="_blank" rel="noopener"><b>Merging</b></a>: App Store ‘오늘의 앱’ 선정</td></tr>
-        <tr><td class="y">2022</td><td><a class="l" href="https://www.behance.net/gallery/159725647/-UIUX-" target="_blank" rel="noopener"><b>마이 핀테크 서비스 해커톤 대상</b></a> (과학기술정보통신부 장관상) · 당근채찍</td></tr>
-      </table>
-    </section>
-
-    <section class="row">
-      <h2>활동 · 발표 · 심사</h2>
-      <table>
-        <tr><td class="y">2026</td><td><a class="l" href="https://likelion.community/hall-of-fame/ideathon-1st" target="_blank" rel="noopener">멋쟁이사자처럼 대학 14기 아이디어톤</a> 심사위원 (기획·콘텐츠)</td></tr>
-        <tr><td class="y">2025</td><td><a class="l" href="https://9oormthon.university/" target="_blank" rel="noopener">구름톤 유니브</a> 시즌톤 멘토 (기획·콘텐츠)</td></tr>
-        <tr><td class="y">2024</td><td>구름톤 유니브 온보딩 발표 「해커톤 기획 마스터하기」<br>구름톤 유니브 단풍톤 멘토 (기획·콘텐츠)</td></tr>
-        <tr><td class="y">2022</td><td><a class="l" href="https://www.inflearn.com/course/infcon2022" target="_blank" rel="noopener">인프콘 2022</a> 발표 「본투비 제너럴리스트가 커뮤니티에서 성장하는 법」</td></tr>
-        <tr><td class="y">2020</td><td>WTM Hackathon in DevFest 발표 「해커톤 챌린지: 맨땅에 헤딩하기;」</td></tr>
-        <tr><td class="y"></td><td>Students @ AI - Seoul Hackathon 멘토 (기획·콘텐츠)</td></tr>
-        <tr><td class="y">2019 ~ 2021</td><td><a class="l" href="https://gdg.community.dev/gdg-seoul/" target="_blank" rel="noopener">GDG Seoul</a>, <a class="l" href="https://gdg.community.dev/gdg-campus-korea/" target="_blank" rel="noopener">GDG Campus Korea</a> 오거나이저</td></tr>
-        <tr><td class="y">2019 ~ 현재</td><td><a class="l" href="https://developers.google.com/womentechmakers" target="_blank" rel="noopener">Women Techmakers</a> Korea 앰버서더</td></tr>
-      </table>
-    </section>
-  </div>
+<header class="cont"><b>한연희</b><span class="mini">PRODUCT · PLATFORM</span></header>
+<section class="res-section" aria-labelledby="more-experience">
+  <div class="section-head"><h2 id="more-experience">Experience (Continued)</h2></div>
+  <article class="job">
+    <h3>goorm · Internal Hackathons</h3>
+    <div class="entry">
+      <h4>함수형 코딩 문제 변환 도구 ‘푸르미’ · <strong>5개 팀 중 1위</strong> <a class="source" href="https://tech.goorm.io/9oormthon-raid-spring-사내-해커톤-후기-푸르미를-만든-네-명의-구르/">프로젝트</a></h4><dl class="stargrid"><dt>Context / Task</dt><dd>함수형 문제 수요, 일반형 문제 변환에 건당 약 20분 소요.</dd><dt>Approach</dt><dd>설문 제안(함수형 선호도 81%) 및 4인 팀 기획·UI 디자인 담당.</dd><dt>Outcome</dt><dd>팀 프로토타입 변환 시간 <strong>약 20분 → 1분 내외</strong>(2023).</dd></dl>
+    </div>
+    <div class="entry">
+      <h4>사업제안서 생성 서비스 ‘GPS’ · <strong>3위</strong> <a class="source" href="https://tech.goorm.io/구름-사내-해커톤-9oormthonraid-summer가-우리에게-남긴-것/">프로젝트</a></h4><dl class="stargrid"><dt>Context / Task</dt><dd>반복되는 사업제안서 작성 부담.</dd><dt>Approach</dt><dd>3인 팀에서 요청서 업로드→목차·초안→발표자료 UX/UI 설계, <a class='external' href='https://vapor-ui.goorm.io/'>Vapor GDS</a> 시안 제작.</dd><dt>Outcome</dt><dd>팀 약 20시간 만에 RAG 프로토타입 완성(2024).</dd></dl>
+    </div>
+  </article>
+  <article class="job">
+    <div class="job-head"><h3>eBrain · OKKY</h3><p class="time">2020.10–2022.04</p></div>
+    <p class="job-info">콘텐츠 에디터(프리랜서) | <a class="external" href="https://okky.kr/">개발자 커뮤니티</a> 회원 13만 명</p>
+    <p class="entry">월간 세미나와 <a class="external" href="https://okky.kr/articles/926634">OKKYCON 2021 「협업의 기술」</a> 기획·운영. 세션 영상 <strong class="mark">14편</strong> 제작, 누적 조회수 <strong class="mark">약 4.8만 회</strong>.</p>
+  </article>
+</section>
+<section class="res-section" aria-labelledby="research">
+  <div class="section-head"><h2 id="research">Research, Side Projects &amp; Awards</h2></div>
+  <dl class="facts">
+    <dt>탐색 연구</dt><dd><strong>대화형 LLM의 UX 리서치 분석 평가</strong> <a class="source" href="https://hanyeonhee.github.io/portfolio.pdf#page=13">포트폴리오</a><br>6개 UX 과제·24개 기준으로 AI 응답을 원자료와 대조. 근거 추적과 수치 정확성을 평가.</dd>
+    <dt>2024</dt><dd><strong>Muse Diary</strong> · Gemini API 일기·음악 추천 앱 PM, Google 공모전 출품. <a class="external" href="https://github.com/geminiApiDevKorea">소스코드</a> · <a class="external" href="https://jyami.tistory.com/160">회고</a> · <a class="external" href="https://youtu.be/lcMANrDdTSw">시연</a></dd>
+    <dt>2022</dt><dd><a class="external" href="https://apps.apple.com/kr/app/merging/id6444030377">merging (머징)</a> · App Store ‘오늘의 앱’ 선정 / <a class="external" href="https://www.behance.net/gallery/159725647/-UIUX-">당근채찍</a> · 마이 핀테크 서비스 해커톤 대상(과학기술정보통신부 장관상)</dd>
+  </dl>
+</section>
+<section class="res-section" aria-labelledby="skills">
+  <div class="section-head"><h2 id="skills">Skills &amp; Tools</h2></div>
+  <p class="entry">교육 상품·웹/앱 기획, 판매·결제·발송 데이터 분석, 생성형 AI 업무 자동화·QA<br>Python(실험 지표 재현·시각화), R(비율 신뢰구간 시각화 기초), Figma, Notion, Google Workspace · 영어 OPIc IM3</p>
+</section>
+<section class="res-section" aria-labelledby="education">
+  <div class="section-head"><h2 id="education">Education</h2></div>
+  <dl class="facts">
+    <dt>2018–2026</dt><dd><a class="external" href="https://www.mju.ac.kr/dcd/7327/subview.do">명지대학교 디지털콘텐츠디자인학과</a> 졸업(재직 병행)</dd>
+    <dt>2022.03–11</dt><dd><a class="external" href="https://developeracademy.postech.ac.kr/academy-program">Apple Developer Academy @ POSTECH</a> 1기 수료</dd>
+    <dt>2019.03–2020.02</dt><dd><a class="external" href="https://likelion.university/">멋쟁이사자처럼</a> 7기 수료(명지대학교 서울)</dd>
+  </dl>
+</section>
+<section class="res-section" aria-labelledby="community">
+  <div class="section-head"><h2 id="community">Community, Talks &amp; Judging</h2></div>
+  <dl class="facts">
+    <dt>2026</dt><dd><a class="external" href="https://likelion.community/hall-of-fame/ideathon-1st">멋쟁이사자처럼 대학 14기 아이디어톤</a> 심사(기획·콘텐츠)</dd>
+    <dt>2024–2025</dt><dd><a class="external" href="https://9oormthon.university/">구름톤 유니브</a> 단풍톤·시즌톤 멘토, 「해커톤 기획 마스터하기」 발표</dd>
+    <dt>2022</dt><dd><a class="external" href="https://www.inflearn.com/course/infcon2022">인프콘</a> 「본투비 제너럴리스트가 커뮤니티에서 성장하는 법」 발표</dd>
+    <dt>2020</dt><dd>WTM Hackathon in DevFest 「해커톤 챌린지: 맨땅에 헤딩하기;」 발표 · Students @ AI – Seoul Hackathon 멘토</dd>
+    <dt>2019–2021</dt><dd><a class="external" href="https://gdg.community.dev/gdg-seoul/">GDG Seoul</a> · <a class="external" href="https://gdg.community.dev/gdg-campus-korea/">GDG Campus Korea</a> 오거나이저</dd>
+    <dt>2019–현재</dt><dd><a class="external" href="https://developers.google.com/womentechmakers">Women Techmakers</a> Korea 앰버서더</dd>
+  </dl>
+</section>
+<footer><span>한연희 · Resume</span><span>02 / 02</span></footer>
 </div>
-
+</main>
 </body>
 </html>
