@@ -15,9 +15,17 @@ with sync_playwright() as p:
  for v in result:
   if v['bottom'] is not None: assert v['bottom'] <= v['footer']-6,(v['id'],v)
  titles=page.locator('.sheet h1').all_inner_texts()
+ codes=page.locator('.sheet').evaluate_all('nodes=>nodes.map(n=>({code:n.querySelector(".rail-code")?.innerText||"",action:n.querySelector(".rail-action")?.innerText||""}))')
  page.pdf(path='portfolio.pdf',print_background=True,prefer_css_page_size=True)
  browser.close()
 with fitz.open('portfolio.pdf') as doc:
  assert len(doc)==len(titles)
- doc.set_toc([[1,f'{i+1:02}. '+' '.join(title.split()),i+1] for i,title in enumerate(titles)])
+ toc=[]
+ for i,title in enumerate(titles):
+  n=i+1; t=' '.join(title.split()); c=codes[i]['code']; a=codes[i]['action']
+  if n==2: toc.append([1,'PROJECT 01 · UX/UI 국비 과정',2])
+  if 2<=n<=7: toc.append([2,f'{a} · {t}',n])
+  elif n==1: toc.append([1,f'{n:02}. {t}',n])
+  else: toc.append([1,f'{c} · {t}',n])
+ doc.set_toc(toc)
  doc.saveIncr()
