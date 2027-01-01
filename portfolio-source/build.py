@@ -165,7 +165,7 @@ right=newsletter_chart()+section('후속 검증',body('VOD 재방문율·구독 
 page(9,'DUOTONE / OPENPATH · VOD 멤버십',op,'뉴스레터 평균 오픈율 24.1% → 29.5%','2025~2026 · 연간 VOD 구독 혜택과 학습 경험',grid(left,right),'출처: 스티비 2026년 3~11월 발송 통계','<a href="https://hanyeonhee.github.io/portfolio-source/assets/p07-2.png">원본 집계 그래프</a>')
 #10 goorm product evolution
 evolution=[
-('01','구름톤 트레이닝','goorm-training-2024.png','기존 상품 운영','수강생·강사 의견을 수집하고 개선 과제를 발굴했습니다.'),
+('01','구름톤 트레이닝','goorm-training-2023-recruit.png','기존 상품 운영','수강생·강사 의견을 수집하고 개선 과제를 발굴했습니다.'),
 ('02','구름톤 딥다이브','deepdive-2024-recruit.png','커리큘럼 재설계','문제 정의, UX 설계, 디자인 QA·시스템, 디자이너 코딩의 4단계로 설계했습니다.'),
 ('03','PROFECT','p09-1.jpeg','실무 프로젝트 보완','딥다이브 수료생 의견을 반영해 100% 팀 프로젝트 심화 과정을 제안했습니다.'),
 ('04','kt cloud TECH UP','techup-pd.png','후속 상품 기획','기존 과정 기획 경험을 바탕으로 후속 프로덕트 디자인 과정 기획에 참여했습니다.')
@@ -217,7 +217,7 @@ def cohort_table():
  rows=[('7월',2,[100,100,100,100,100,100]),('8월',8,[100,100,100,87,87]),('9월',22,[100,100,95,90]),('10월',22,[100,100,95]),('11월',6,[83,66]),('12월',6,[100])]
  result='<table class="retention-table"><thead><tr><th>추가월</th><th>추가</th>'+''.join(f'<th>{i}개월차</th>' for i in range(6))+'</tr></thead><tbody>'
  for month,n,values in rows:
-  result+=f'<tr><td>{month}</td><td>{n}명</td>'+''.join(f'<td style="background:{"#b3c8f5" if v==100 else "#c3d3f4" if v>=95 else "#d8e3f7" if v>=87 else "#e2eafa" if v>=80 else "#eff3fb"};color:#203b74;font-weight:650">{v}%</td>' for v in values)+''.join('<td class="unavailable">—</td>' for v in range(6-len(values)))+'</tr>'
+  result+=f'<tr><td>{month}</td><td>{n}명</td>'+''.join(f'<td style="background:{"#b3c8f5" if v==100 else "#c3d3f4" if v>=95 else "#d8e3f7" if v>=87 else "#e2eafa" if v>=80 else "#eff3fb"};color:#203b74;font-weight:650">{v}%</td>' for v in values)+''.join('<td class="unavailable"></td>' for v in range(6-len(values)))+'</tr>'
  return result+'</tbody></table>'
 def card_bars():
  rows=[('첫 카드',12,38),('후속 카드 2~6장 합계',9,13)]
@@ -229,7 +229,7 @@ def card_bars():
  parts.append('</svg>');return ''.join(parts)
 channel_kpis='<div class="channel-kpis"><div><small>12월 발송</small><b>5,149회</b><span>메시지 3건</span></div><div class="primary"><small>총 열람</small><b>2,094회</b><span>전월 대비 +241%</span></div><div><small>클릭</small><b>143회</b><span>채널 메시지 합계</span></div></div>'
 left='<h2>캐러셀 클릭이 집중된 첫 카드</h2><div class="two first-card-visual"><figure><div class="first-banner"><img src="assets/kakao-sent-4.jpg"></div><figcaption><b>포트폴리오</b> · 전체 클릭률 3.1%</figcaption></figure><figure><div class="first-banner"><img src="assets/kakao-sent-5.jpg"></div><figcaption><b>디자인시스템</b> · 전체 클릭률 8.6%</figcaption></figure></div>'+card_bars()+'<div class="channel-insight"><b>첫 장 클릭 50회 / 전체 72회</b><p>첫 장 조회 1,536회, 두 번째 장은 192회(-87.5%). 첫 카드에 고객의 고민과 핵심 메시지를 배치하는 것이 중요했습니다.</p></div>'
-right='<h2>신규 친구의 월별 유지율</h2>'+cohort_table()+small('월별 신규 친구 기준 · —: 아직 집계 기간이 지나지 않음')+'<div class="channel-audience"><h2>채널 이용자</h2><div><b>1,703명</b><span>채널 친구</span></div><div><b>30~34세</b><span>가장 많은 연령대</span></div><div><b>서울</b><span>가장 많은 지역</span></div></div>'
+right='<h2>채널 친구 추가 월별 유지율</h2>'+cohort_table()+'<div class="channel-audience"><h2>채널 이용자</h2><div><b>1,703명</b><span>채널 친구</span></div><div><b>30~34세</b><span>가장 많은 연령대</span></div><div><b>서울</b><span>가장 많은 지역</span></div></div>'
 page(20,'DUOTONE / OPENPATH · UX/UI 국비 과정','2026.12 · 카카오톡 채널 관리자','캐러셀 클릭의 69.4%가 첫 장에 집중됐습니다','카카오톡 채널 월간 성과 · 12/29 캐러셀 비교',channel_kpis+grid(left,right,'channel-layout'),'출처: 카카오톡 채널 관리자 2026년 12월 리포트·메시지 상세통계',typ='data')
 assert len(P)==20
 P=[P[k-1] for k in ORDER]
