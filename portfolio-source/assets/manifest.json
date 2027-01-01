@@ -1,0 +1,359 @@
+{
+  "1": {
+    "images": [],
+    "links": [
+      "mailto:jess0884@gmail.com",
+      "https://hanyeonhee.github.io/"
+    ]
+  },
+  "2": {
+    "images": [],
+    "links": []
+  },
+  "3": {
+    "images": [
+      {
+        "file": "p03-1.jpeg",
+        "bbox": [
+          40.5,
+          384.0,
+          143.25,
+          474.0
+        ],
+        "width": 550,
+        "height": 482
+      },
+      {
+        "file": "p03-2.png",
+        "bbox": [
+          186.0,
+          384.0,
+          343.5,
+          474.0
+        ],
+        "width": 545,
+        "height": 311
+      },
+      {
+        "file": "p03-3.png",
+        "bbox": [
+          435.75,
+          166.5,
+          885.75,
+          399.0
+        ],
+        "width": 1920,
+        "height": 992
+      }
+    ],
+    "links": [
+      "https://openpath.kr/pages/GUKBI",
+      "https://www.instagram.com/openpath.kr/reels/"
+    ]
+  },
+  "4": {
+    "images": [
+      {
+        "file": "p04-1.png",
+        "bbox": [
+          315.75,
+          120.0,
+          891.0,
+          515.25
+        ],
+        "width": 2048,
+        "height": 1408
+      }
+    ],
+    "links": []
+  },
+  "5": {
+    "images": [],
+    "links": [
+      "https://www.instagram.com/openpath.kr/reels/"
+    ]
+  },
+  "6": {
+    "images": [
+      {
+        "file": "p06-1.jpeg",
+        "bbox": [
+          40.5,
+          306.0,
+          175.5,
+          396.0
+        ],
+        "width": 792,
+        "height": 528
+      },
+      {
+        "file": "p06-2.jpeg",
+        "bbox": [
+          210.0,
+          306.0,
+          345.0,
+          396.0
+        ],
+        "width": 280,
+        "height": 187
+      }
+    ],
+    "links": []
+  },
+  "7": {
+    "images": [
+      {
+        "file": "p07-1.png",
+        "bbox": [
+          40.5,
+          359.25,
+          208.5,
+          450.75
+        ],
+        "width": 560,
+        "height": 305
+      },
+      {
+        "file": "p07-2.png",
+        "bbox": [
+          518.25,
+          375.75,
+          714.75,
+          467.25
+        ],
+        "width": 1112,
+        "height": 518
+      }
+    ],
+    "links": []
+  },
+  "8": {
+    "images": [
+      {
+        "file": "p08-1.jpeg",
+        "bbox": [
+          453.75,
+          132.0,
+          867.75,
+          364.5
+        ],
+        "width": 1024,
+        "height": 576
+      }
+    ],
+    "links": [
+      "https://blog.goorm.io/player_interview_leejaehyuk_leedonggwan/",
+      "https://deepdive.goorm.io/product-design",
+      "https://ktcloud-techup.com/product-design/"
+    ]
+  },
+  "9": {
+    "images": [
+      {
+        "file": "p09-1.jpeg",
+        "bbox": [
+          419.25,
+          148.5,
+          610.5,
+          426.0
+        ],
+        "width": 759,
+        "height": 1100
+      },
+      {
+        "file": "p09-2.jpeg",
+        "bbox": [
+          624.75,
+          148.5,
+          902.25,
+          426.0
+        ],
+        "width": 1000,
+        "height": 1000
+      }
+    ],
+    "links": [
+      "https://linkareer.com/activity/215265"
+    ]
+  },
+  "10": {
+    "images": [
+      {
+        "file": "p10-1.jpeg",
+        "bbox": [
+          410.25,
+          132.0,
+          911.25,
+          430.5
+        ],
+        "width": 1200,
+        "height": 716
+      }
+    ],
+    "links": [
+      "https://tech.goorm.io/9oormthon-raid-spring-%EC%82%AC%EB%82%B4-%ED%95%B4%EC%BB%A4%ED%86%A4-%ED%9B%84%EA%B8%B0-%ED%91%B8%EB%A5%B4%EB%AF%B8%EB%A5%BC-%EB%A7%8C%EB%93%A0-%EB%84%A4-%EB%AA%85%EC%9D%98-%EA%B5%AC%EB%A5%B4/"
+    ]
+  },
+  "11": {
+    "images": [
+      {
+        "file": "p11-1.jpeg",
+        "bbox": [
+          424.5,
+          132.0,
+          897.0,
+          430.5
+        ],
+        "width": 1200,
+        "height": 759
+      }
+    ],
+    "links": [
+      "https://tech.goorm.io/%EA%B5%AC%EB%A6%84-%EC%82%AC%EB%82%B4-%ED%95%B4%EC%BB%A4%ED%86%A4-9oormthonraid-summer%EA%B0%80-%EC%9A%B0%EB%A6%AC%EC%97%90%EA%B2%8C-%EB%82%A8%EA%B8%B4-%EA%B2%83/",
+      "https://vapor-ui.goorm.io/"
+    ]
+  },
+  "12": {
+    "images": [
+      {
+        "file": "p12-1.jpeg",
+        "bbox": [
+          410.25,
+          132.0,
+          911.25,
+          430.5000305175781
+        ],
+        "width": 1863,
+        "height": 1111
+      }
+    ],
+    "links": [
+      "https://okky.kr/articles/926634",
+      "https://okky.kr/"
+    ]
+  },
+  "13": {
+    "images": [
+      {
+        "file": "p13-1.jpeg",
+        "bbox": [
+          438.75,
+          132.0,
+          882.75,
+          430.5
+        ],
+        "width": 844,
+        "height": 568
+      }
+    ],
+    "links": [
+      "https://jyami.tistory.com/160",
+      "https://github.com/geminiApiDevKorea"
+    ]
+  },
+  "14": {
+    "images": [
+      {
+        "file": "p14-1.jpeg",
+        "bbox": [
+          40.5,
+          332.25,
+          224.99998474121094,
+          482.25
+        ],
+        "width": 810,
+        "height": 658
+      },
+      {
+        "file": "p14-2.jpeg",
+        "bbox": [
+          241.5,
+          334.5,
+          435.0,
+          479.25
+        ],
+        "width": 850,
+        "height": 635
+      },
+      {
+        "file": "p14-3.jpeg",
+        "bbox": [
+          501.0,
+          336.75,
+          585.75,
+          486.75
+        ],
+        "width": 392,
+        "height": 696
+      },
+      {
+        "file": "p14-4.jpeg",
+        "bbox": [
+          626.25,
+          336.75,
+          710.25,
+          486.75
+        ],
+        "width": 392,
+        "height": 696
+      },
+      {
+        "file": "p14-5.jpeg",
+        "bbox": [
+          750.75,
+          336.75,
+          835.5,
+          486.75
+        ],
+        "width": 392,
+        "height": 696
+      }
+    ],
+    "links": [
+      "https://www.behance.net/gallery/159725647/-UIUX-",
+      "https://apps.apple.com/kr/app/merging/id6444030377",
+      "https://kr.linkedin.com/posts/junyeong-lee_%EC%98%A4%EB%8A%98%EC%9D%98-%EC%95%B1-merging-activity-7232693857023352833-EihO"
+    ]
+  },
+  "15": {
+    "images": [
+      {
+        "file": "p15-1.jpeg",
+        "bbox": [
+          510.0,
+          162.74998474121094,
+          613.5,
+          386.25
+        ],
+        "width": 324,
+        "height": 700
+      },
+      {
+        "file": "p15-2.jpeg",
+        "bbox": [
+          655.5,
+          162.74998474121094,
+          758.25,
+          386.25
+        ],
+        "width": 324,
+        "height": 700
+      },
+      {
+        "file": "p15-3.jpeg",
+        "bbox": [
+          800.25,
+          162.74998474121094,
+          903.75,
+          386.25
+        ],
+        "width": 324,
+        "height": 700
+      }
+    ],
+    "links": [
+      "https://hanyeonhee.github.io/ux-research-paper.pdf",
+      "https://hanyeonhee.github.io/ux-research-slides.pdf"
+    ]
+  }
+}
