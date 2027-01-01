@@ -1,7 +1,7 @@
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 import os
-html=Path('index.html').read_text().replace('<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">','<style>@font-face{font-family:Pretendard;src:url(Pretendard-Regular.ttf) format("truetype");font-weight:100 900;}</style>')
+html=Path('index.html').read_text().replace('<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">','<style>@font-face{font-family:Pretendard;src:url(Pretendard-Regular.ttf) format("truetype");font-weight:400;}</style>')
 Path('index-local.html').write_text(html)
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path=os.environ['CHROMIUM_PATH'],headless=True,args=['--no-sandbox'])
