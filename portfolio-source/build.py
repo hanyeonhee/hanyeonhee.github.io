@@ -57,7 +57,7 @@ def rail(k):
  action = "ACTION " + (action.split()[-1].zfill(2) if len(action.split())>1 else "01")
  nav = ''
  if k in (3,4,5,6,19,20,22):
-  nav = '<div class="action-nav">'+''.join(f'<a class="{"sel" if j==k else ""}" href="#page-{j:02}" aria-label="수행 {NEW_NUM[j]-1}">{NEW_NUM[j]-1}</a>' for j in ORDER[1:7])+'</div>'
+  nav = '<div class="action-nav">'+''.join(f'<a class="{"sel" if j==k else ""}" href="#page-{j:02}" aria-label="{html.escape(journey_meta[j][2])}" title="{html.escape(journey_meta[j][2])}">{NEW_NUM[j]-1}</a>' for j in ORDER[1:7])+'</div>'
  # Smooth quadratic silhouette, cut into five horizontal ribbons. Labels follow each curved edge.
  bands=[]
  active_tones=['#3159d4','#3159d4','#2853c7','#2853c7','#2853c7']
@@ -94,7 +94,7 @@ def rail(k):
   parts.append('</svg>');rows=''.join(parts)
  legend_html='<span class="legend-dot"></span>관여 단계' if k not in (12,13,17,18,23) else '<span class="legend-dot"></span>참여 단계'
 
- return f'<aside class="journey-rail" aria-label="프로젝트 번호와 수행 영역"><div class="rail-code">{project}</div><div class="rail-action">{action.replace("ACTION", "수행")}</div><p class="rail-label">{label}</p>{nav}<div class="rail-divider"></div><div class="journey-title">{title}</div><p class="journey-caption">{caption}</p><div class="journey-list">{rows}</div>{outside}<p class="journey-legend">{legend_html}</p></aside>'
+ return f'<aside class="journey-rail" aria-label="프로젝트와 담당 업무"><div class="rail-code">{project}</div><div class="rail-action">{html.escape(label)}</div>{nav}<div class="rail-divider"></div><div class="journey-title">{title}</div><p class="journey-caption">{caption}</p><div class="journey-list">{rows}</div>{outside}<p class="journey-legend">{legend_html}</p></aside>'
 
 # Evidence graphics: native SVG generated from the supplied, verified aggregate values.
 COBALT='#3159d4'; SECONDARY='#a7b9e9'; THIRD='#63738b'; INK='#253248'
@@ -584,6 +584,9 @@ body{background:#eef0f1}
 .ad-cost-bar i{display:block;height:100%}
 
 .research-merged .fine{font-size:12px!important;line-height:1.46!important}.ai-denominator{font-weight:650;color:#53647d}.ad-observation{margin-top:20px!important}
+
+/* Role-only left rail labels; preserve numbered internal navigation. */
+.sheet .rail-action{font-size:17px;line-height:1.38;font-weight:740;letter-spacing:-.025em;word-break:keep-all;margin-top:10px;min-height:47px;color:#20242a}.sheet .action-nav{margin-top:12px;gap:3px}.sheet .action-nav a{width:18px;height:18px;border:1px solid #d6e0f2;background:#fff;border-radius:50%;font-size:11px;color:#6d7b8d}.sheet .action-nav a.sel{background:#2853c7;border-color:#2853c7;color:#fff;font-weight:750}.sheet .rail-divider{margin-top:19px}
 '''
 doc='<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>한연희 | PM 포트폴리오</title><style>'+css+'</style></head><body><main>'+''.join(P)+'</main></body></html>'
 doc=re.sub(r'page-(\d{2})(?!\d)',lambda m:f'page-{NEW_NUM.get(int(m.group(1)),int(m.group(1))):02}',doc)
