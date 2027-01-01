@@ -24,7 +24,7 @@ with fitz.open('portfolio.pdf') as doc:
  for i,title in enumerate(titles):
   n=i+1; t=' '.join(title.split()); c=codes[i]['code']; a=codes[i]['action']
   if n==2: toc.append([1,'PROJECT 01 · UX/UI 국비 과정',2])
-  if 2<=n<=7: toc.append([2,f'{a} · {t}',n])
+  if 2<=n<=8: toc.append([2,f'{a} · {t}',n])
   elif n==1: toc.append([1,f'{n:02}. {t}',n])
   else: toc.append([1,f'{c} · {t}',n])
  doc.set_toc(toc)
