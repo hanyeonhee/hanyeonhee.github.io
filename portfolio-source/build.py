@@ -254,7 +254,15 @@ right=section('메시지 구성',body('행사·세미나는 신청 버튼, 과�
 rows=[('kakao-sent-1.jpg','9/18 · OPEN SQUARE','발송 1,716회 · 총 열람 906회 · 클릭 107회'),('kakao-sent-2.jpg','11/19 · Physical AI 세미나','발송 1,738회 · 총 열람 868회 · 클릭 92회'),('kakao-sent-3.jpg','12/15 · 포트폴리오 세미나','발송 1,722회 · 총 열람 745회 · 클릭 71회'),('kakao-sent-4.jpg','12/29 · 포트폴리오 과정','발송 1,718회 · 총 열람 748회 · 클릭 21회'),('kakao-sent-5.jpg','12/29 · 디자인시스템','발송 1,709회 · 총 열람 601회 · 클릭 51회')]
 def sent_group(title,items,concise=False):
  if concise: items=[(name,label,desc.split(' · ')[-1]) for name,label,desc in items]
- return '<div class="sent-group"><h2>'+title+'</h2><div class="sent-row">'+''.join(f'<figure><div class="sent-photo"><img src="assets/{name}" alt="{html.escape(label)}"></div><figcaption><b>{html.escape(label)}</b><br>{html.escape(desc)}</figcaption></figure>' for name,label,desc in items)+'</div></div>'
+ def render_card(name,label,desc):
+  front=f'<img src="assets/{name}" alt="{html.escape(label)}">'
+  if name in ("kakao-sent-4.jpg","kakao-sent-5.jpg"):
+   next_name=name.replace(".jpg","-next.jpg")
+   photo=f'<div class="sent-photo carousel-photo">{front}<img class="carousel-next" src="assets/{next_name}" alt="실제 두 번째 카드 일부"></div>'
+  else:
+   photo=f'<div class="sent-photo">{front}</div>'
+  return f'<figure>{photo}<figcaption><b>{html.escape(label)}</b><br>{html.escape(desc)}</figcaption></figure>'
+ return '<div class="sent-group"><h2>'+title+'</h2><div class="sent-row">'+''.join(render_card(*item) for item in items)+'</div></div>'
 content=grid(left,right)+'<div class="kakao-sent-gallery">'+sent_group('행사·세미나 단일 카드',rows[:3])+sent_group('과정 모집 캐러셀',rows[3:])+'</div>'+small('카카오톡 채널 메시지별 발송·총 열람·클릭 집계')
 page(19,'DUOTONE / OPENPATH · 카카오톡 채널 운영','2026.09~12 · 실제 발송 광고','메시지 목적에 맞춰 카카오톡 광고를 구성·발송했습니다','오픈스퀘어·무료 세미나·국비 과정 모집 | 광고 메시지 사례',content,'출처: 오픈패스 채널 수신 화면 및 메시지 상세통계',link(5,'4 · Meta 광고 분석')+'　'+link(20,'6 · 채널 성과'),typ='data')
 #20 Channel statistics: exact values from user-shared monthly and profile analytics.
@@ -547,6 +555,10 @@ body{background:#eef0f1}
 .channel-creatives .sent-photo,.channel-creatives .sent-group:last-child .sent-photo{height:209px;align-items:center}
 .channel-creatives .sent-photo img,.channel-creatives .sent-group:last-child .sent-photo img{max-height:209px!important;max-width:100%;border-radius:9px!important;clip-path:inset(1.4px 1.4px 1.8px round 9px)!important}
 .channel-creatives .sent-row figcaption{font-size:11px!important;line-height:1.3;margin:3px 0 0}
+.channel-creatives .carousel-photo{isolation:isolate;gap:0;padding-right:0}
+.channel-creatives .carousel-photo>img:first-child{position:relative;z-index:2;flex-shrink:0}
+.channel-creatives .carousel-photo>img.carousel-next{position:relative;z-index:1;flex-shrink:0;height:188px!important;width:auto!important;max-height:188px!important;max-width:44px!important;margin-left:-5px;border-radius:6px 3px 3px 6px!important;clip-path:inset(1px 0px 1px 1px round 6px 3px 3px 6px)!important}
+
 .channel-bottom{display:grid;grid-template-columns:1.03fr 1.08fr .88fr;gap:20px;align-items:start}
 .channel-bottom h2{font-size:16px;margin:0 0 4px}
 .channel-bottom .click-comparison{margin:4px 0 0;font-size:11.3px}
